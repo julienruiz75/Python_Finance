@@ -15,134 +15,134 @@ jupyter lab
 
 | Niveau | Jours | Blocs |
 |---|---|---|
-| 🟢 Débutant | 1–25 | Fondations Python · Maths et statistiques financières |
-| 🔵 Intermédiaire | 26–50 | Backtest et stratégies · Portefeuille et facteurs |
-| 🟠 Avancé | 51–75 | Pricing d'options · Greeks et hedging |
-| 🔴 Expert | 76–100 | Gestion des risques · Modèles avancés et quant |
+| 🟢 Débutant | 1–22 | Les librairies essentielles appliquées à la finance · Fondamentaux quant |
+| 🔵 Intermédiaire | 23–48 | Backtest et stratégies de trading · Portefeuille et facteurs |
+| 🟠 Avancé | 49–70 | Gestion des risques · Pricing d'options |
+| 🔴 Expert | 71–100 | Greeks, hedging et stratégies d'options · Modèles avancés et stratégies quant |
 
 ---
 
 ## 🟢 Niveau 1 — Débutant
 
-### Bloc 1 — Fondations Python pour la finance (jours 1–12)
+### Bloc 1 — Les librairies essentielles appliquées à la finance (jours 1–12)
 
-- [x] **Jour 1** — Anatomie des données de marché : OHLCV, Close vs Adj Close, rendements simples et log
-- [ ] **Jour 2** — Python essentiel : types, listes, dictionnaires, fonctions — calculateur de P&L et d'intérêts composés
-- [ ] **Jour 3** — Boucles et conditions : échéancier d'un prêt, flux d'une obligation, ordres stop
-- [ ] **Jour 4** — Programmation orientée objet : classes `Action`, `Obligation`, `Option`, `Portefeuille`
-- [ ] **Jour 5** — NumPy : vectorisation, broadcasting, rendements et volatilité sur matrices de prix
-- [ ] **Jour 6** — NumPy aléatoire : graines, lois usuelles, premières simulations de prix
-- [ ] **Jour 7** — Pandas I : DataFrame, index temporel, sélection, nettoyage des données
-- [ ] **Jour 8** — Pandas II : resample, rolling, groupby, alignement et fusion multi-actifs
-- [ ] **Jour 9** — Visualisation financière : chandeliers, base 100, drawdowns, heatmaps (matplotlib et plotly)
-- [ ] **Jour 10** — Sources de données : yfinance, FRED, CSV, calendriers de trading, valeurs manquantes
-- [ ] **Jour 11** — Code propre : fonctions réutilisables, module `utils`, tests avec `assert` et `pytest`
-- [ ] **Jour 12** — 🧩 Projet : tableau de bord d'analyse d'une action
+- [x] **Jour 1** — Anatomie des données de marché : OHLCV, Close vs Adj Close, rendements simples et log *(pandas, yfinance)*
+- [ ] **Jour 2** — Python express pour la finance : types, fonctions, classes — un mini-portefeuille en objets
+- [ ] **Jour 3** — NumPy I : vectorisation, broadcasting, rendements, volatilité et matrice de covariance
+- [ ] **Jour 4** — NumPy II : nombres aléatoires, lois usuelles, simulation de trajectoires de prix
+- [ ] **Jour 5** — Pandas I : séries temporelles, index de dates, sélection, nettoyage
+- [ ] **Jour 6** — Pandas II : multi-actifs, resample, rolling, groupby, fusion
+- [ ] **Jour 7** — Matplotlib et Seaborn : performance base 100, drawdowns, distributions, heatmaps de corrélation
+- [ ] **Jour 8** — Plotly : chandeliers, graphiques interactifs, premier mini-dashboard
+- [ ] **Jour 9** — SciPy : lois statistiques, tests, optimisation (`minimize`) et recherche de racines (`brentq`)
+- [ ] **Jour 10** — Statsmodels : régression et bêta, test de stationnarité ADF, autocorrélations
+- [ ] **Jour 11** — scikit-learn : régression, ACP sur des rendements, clustering de régimes de marché
+- [ ] **Jour 12** — 🧩 Projet : tableau de bord d'analyse d'une action et boîte à outils `utils.py` réutilisable
 
-### Bloc 2 — Maths et statistiques financières (jours 13–25)
+### Bloc 2 — Fondamentaux quant (jours 13–22)
 
-- [ ] **Jour 13** — Statistiques des rendements : moyenne, variance, skewness, kurtosis, annualisation
-- [ ] **Jour 14** — Distributions : normalité, queues épaisses, loi de Student, QQ-plot, Jarque-Bera
-- [ ] **Jour 15** — Corrélation et covariance : matrices, corrélations glissantes, décorrélation en crise
-- [ ] **Jour 16** — Régression linéaire : moindres carrés, bêta d'une action, statsmodels
-- [ ] **Jour 17** — Séries temporelles : stationnarité, test ADF, autocorrélation, marche aléatoire
-- [ ] **Jour 18** — Taux et actualisation : composition discrète et continue, VAN, TRI
-- [ ] **Jour 19** — Obligations : prix, rendement actuariel, duration, convexité
-- [ ] **Jour 20** — Courbe des taux : bootstrap, interpolation, modèle de Nelson-Siegel
-- [ ] **Jour 21** — Indicateurs de performance : Sharpe, Sortino, Calmar, Information ratio, max drawdown
-- [ ] **Jour 22** — De la marche aléatoire au mouvement brownien
-- [ ] **Jour 23** — Mouvement brownien géométrique et lemme d'Itô
-- [ ] **Jour 24** — Méthode de Monte Carlo : convergence, intervalles de confiance, réduction de variance
-- [ ] **Jour 25** — 🧩 Projet : rapport statistique complet sur un univers d'actions
+- [ ] **Jour 13** — Statistiques des rendements : moments, queues épaisses, Jarque-Bera, QQ-plot
+- [ ] **Jour 14** — Corrélation, covariance et diversification
+- [ ] **Jour 15** — Indicateurs de performance : Sharpe, Sortino, Calmar, Information ratio
+- [ ] **Jour 16** — Drawdowns : profondeur, durée, temps de récupération
+- [ ] **Jour 17** — Taux et actualisation : composition continue, VAN, obligations, duration, convexité
+- [ ] **Jour 18** — Mouvement brownien géométrique et lemme d'Itô
+- [ ] **Jour 19** — Méthode de Monte Carlo : convergence, intervalles de confiance, réduction de variance
+- [ ] **Jour 20** — Estimateurs de volatilité : historique, EWMA, Parkinson, Garman-Klass
+- [ ] **Jour 21** — Premier pas en risque : VaR et Expected Shortfall
+- [ ] **Jour 22** — 🧩 Projet : rapport quantitatif complet sur un univers d'actions
 
 ---
 
 ## 🔵 Niveau 2 — Intermédiaire
 
-### Bloc 3 — Backtest et stratégies de trading (jours 26–38)
+### Bloc 3 — Backtest et stratégies de trading (jours 23–37)
 
-- [ ] **Jour 26** — Construire un moteur de backtest vectorisé : signaux, positions, P&L
-- [ ] **Jour 27** — Les biais de backtest : look-ahead, survivorship, data snooping
-- [ ] **Jour 28** — Coûts de transaction, slippage et turnover
-- [ ] **Jour 29** — Momentum time-series : croisement de moyennes mobiles
-- [ ] **Jour 30** — Trend following multi-actifs : breakouts de Donchian
-- [ ] **Jour 31** — Momentum cross-sectional : classement d'un univers d'actions
-- [ ] **Jour 32** — Mean reversion : z-score, bandes de Bollinger, RSI
-- [ ] **Jour 33** — Pairs trading : cointégration d'Engle-Granger et trading du spread
-- [ ] **Jour 34** — Filtre de Kalman : ratio de couverture dynamique en pairs trading
-- [ ] **Jour 35** — Saisonnalités : jour de la semaine, fin de mois, overnight vs intraday
-- [ ] **Jour 36** — Dimensionnement des positions : volatility targeting et critère de Kelly
-- [ ] **Jour 37** — Walk-forward, optimisation des paramètres et deflated Sharpe ratio
-- [ ] **Jour 38** — 🧩 Projet : comparer plusieurs stratégies sur un même univers
+- [ ] **Jour 23** — Construire un moteur de backtest vectorisé : signaux, positions, P&L
+- [ ] **Jour 24** — Les biais de backtest : look-ahead, survivorship, data snooping
+- [ ] **Jour 25** — Coûts de transaction, slippage et turnover
+- [ ] **Jour 26** — Momentum time-series : croisement de moyennes mobiles
+- [ ] **Jour 27** — Trend following multi-actifs : breakouts de Donchian
+- [ ] **Jour 28** — Momentum cross-sectional : classement d'un univers d'actions
+- [ ] **Jour 29** — Mean reversion : z-score, bandes de Bollinger, RSI
+- [ ] **Jour 30** — Pairs trading : cointégration d'Engle-Granger et trading du spread
+- [ ] **Jour 31** — Filtre de Kalman : ratio de couverture dynamique
+- [ ] **Jour 32** — Saisonnalités : jour de la semaine, fin de mois, overnight vs intraday
+- [ ] **Jour 33** — Dimensionnement des positions : volatility targeting et critère de Kelly
+- [ ] **Jour 34** — Walk-forward, optimisation des paramètres et deflated Sharpe ratio
+- [ ] **Jour 35** — Backtest événementiel orienté objet : ordres, exécution, portefeuille
+- [ ] **Jour 36** — Tear sheet : rapport de performance professionnel d'une stratégie
+- [ ] **Jour 37** — 🧩 Projet : comparer plusieurs stratégies sur un même univers
 
-### Bloc 4 — Portefeuille et facteurs (jours 39–50)
+### Bloc 4 — Portefeuille et facteurs (jours 38–48)
 
-- [ ] **Jour 39** — Théorie de Markowitz : frontière efficiente
-- [ ] **Jour 40** — Optimisation sous contraintes avec scipy : variance minimale, Sharpe maximal
-- [ ] **Jour 41** — CAPM : bêta, alpha, security market line
-- [ ] **Jour 42** — Modèle de Fama-French : régression multi-facteurs
-- [ ] **Jour 43** — Construire ses facteurs : value, momentum, low volatility, quality
-- [ ] **Jour 44** — Risk parity et contributions au risque
-- [ ] **Jour 45** — Modèle de Black-Litterman
-- [ ] **Jour 46** — Estimer la covariance : shrinkage de Ledoit-Wolf, analyse en composantes principales
-- [ ] **Jour 47** — Rebalancement : calendaire vs par seuils, impact des coûts
-- [ ] **Jour 48** — Estimateurs de volatilité : historique, EWMA, Parkinson, Garman-Klass
-- [ ] **Jour 49** — Modèles GARCH : estimation et prévision de la volatilité
-- [ ] **Jour 50** — 🧩 Projet : allocation multi-actifs rebalancée et backtestée
+- [ ] **Jour 38** — Théorie de Markowitz : frontière efficiente
+- [ ] **Jour 39** — Optimisation sous contraintes : variance minimale, Sharpe maximal
+- [ ] **Jour 40** — CAPM : bêta, alpha, security market line
+- [ ] **Jour 41** — Modèle de Fama-French : régression multi-facteurs
+- [ ] **Jour 42** — Construire ses facteurs : value, momentum, low volatility, quality
+- [ ] **Jour 43** — Risk parity et contributions au risque
+- [ ] **Jour 44** — Modèle de Black-Litterman
+- [ ] **Jour 45** — Estimer la covariance : shrinkage de Ledoit-Wolf et ACP
+- [ ] **Jour 46** — Rebalancement : calendaire vs par seuils, impact des coûts
+- [ ] **Jour 47** — Modèles GARCH : estimation et prévision de la volatilité
+- [ ] **Jour 48** — 🧩 Projet : allocation multi-actifs rebalancée et backtestée
 
 ---
 
 ## 🟠 Niveau 3 — Avancé
 
-### Bloc 5 — Pricing d'options (jours 51–63)
+### Bloc 5 — Gestion des risques (jours 49–58)
 
-- [ ] **Jour 51** — Les options : calls, puts, payoffs, vocabulaire du desk
-- [ ] **Jour 52** — Forwards et futures : cost of carry, dividendes, repo
-- [ ] **Jour 53** — Parité call-put et bornes d'arbitrage
-- [ ] **Jour 54** — Modèle binomial de Cox-Ross-Rubinstein
-- [ ] **Jour 55** — Black-Scholes-Merton I : portefeuille de couverture et EDP
-- [ ] **Jour 56** — Black-Scholes-Merton II : formule fermée, propriétés, limites
-- [ ] **Jour 57** — Pricing par Monte Carlo et comparaison à Black-Scholes
-- [ ] **Jour 58** — Différences finies : résolution numérique de l'EDP (explicite, implicite, Crank-Nicolson)
-- [ ] **Jour 59** — Options américaines : arbre binomial et Longstaff-Schwartz
-- [ ] **Jour 60** — Volatilité implicite : Newton-Raphson et méthode de Brent
-- [ ] **Jour 61** — Smile et skew de volatilité sur des chaînes d'options réelles
-- [ ] **Jour 62** — Surface de volatilité : interpolation et paramétrisation SVI
-- [ ] **Jour 63** — 🧩 Projet : pricer d'options multi-méthodes
+- [ ] **Jour 49** — Value at Risk : historique, paramétrique, Monte Carlo
+- [ ] **Jour 50** — Expected Shortfall et backtesting de VaR (Kupiec, Christoffersen)
+- [ ] **Jour 51** — Décomposition du risque : VaR marginale, VaR par composante
+- [ ] **Jour 52** — Théorie des valeurs extrêmes : POT et loi de Pareto généralisée
+- [ ] **Jour 53** — Copules : modéliser la dépendance entre actifs
+- [ ] **Jour 54** — Stress tests : scénarios historiques (2008, 2020) et hypothétiques
+- [ ] **Jour 55** — Régimes de marché : modèles de Markov cachés
+- [ ] **Jour 56** — Risque de liquidité et impact de marché : modèle d'Almgren-Chriss
+- [ ] **Jour 57** — Construire un tableau de bord de risque
+- [ ] **Jour 58** — 🧩 Projet : système de risque d'un portefeuille actions
 
-### Bloc 6 — Greeks et hedging (jours 64–75)
+### Bloc 6 — Pricing d'options (jours 59–70)
 
-- [ ] **Jour 64** — Delta : dérivation, profils selon le spot et la maturité
-- [ ] **Jour 65** — Gamma et convexité
-- [ ] **Jour 66** — Vega et sensibilité à la volatilité
-- [ ] **Jour 67** — Theta, rho et arbitrage theta-gamma du P&L
-- [ ] **Jour 68** — Greeks de second ordre : vanna, volga, charm
-- [ ] **Jour 69** — Greeks numériques : différences finies, pathwise, likelihood ratio
-- [ ] **Jour 70** — Delta hedging discret : simulation et erreur de couverture
-- [ ] **Jour 71** — Hedging delta-gamma et delta-vega
-- [ ] **Jour 72** — Attribution du P&L d'un book d'options par greek
-- [ ] **Jour 73** — Volatilité réalisée vs implicite : variance risk premium
-- [ ] **Jour 74** — Stratégies d'options : spreads, straddles, strangles, butterflies, condors
-- [ ] **Jour 75** — 🧩 Projet : gérer un book d'options sur un mois simulé
+- [ ] **Jour 59** — Les options : calls, puts, payoffs, vocabulaire du desk
+- [ ] **Jour 60** — Forwards et futures : cost of carry, dividendes, repo
+- [ ] **Jour 61** — Parité call-put et bornes d'arbitrage
+- [ ] **Jour 62** — Modèle binomial de Cox-Ross-Rubinstein
+- [ ] **Jour 63** — Black-Scholes-Merton I : portefeuille de couverture et EDP
+- [ ] **Jour 64** — Black-Scholes-Merton II : formule fermée, propriétés, limites
+- [ ] **Jour 65** — Pricing par Monte Carlo et comparaison à Black-Scholes
+- [ ] **Jour 66** — Différences finies : explicite, implicite, Crank-Nicolson
+- [ ] **Jour 67** — Options américaines : arbre binomial et Longstaff-Schwartz
+- [ ] **Jour 68** — Volatilité implicite : Newton-Raphson et méthode de Brent
+- [ ] **Jour 69** — Smile, skew et surface de volatilité : paramétrisation SVI
+- [ ] **Jour 70** — 🧩 Projet : pricer d'options multi-méthodes
 
 ---
 
 ## 🔴 Niveau 4 — Expert
 
-### Bloc 7 — Gestion des risques (jours 76–85)
+### Bloc 7 — Greeks, hedging et stratégies d'options (jours 71–85)
 
-- [ ] **Jour 76** — Value at Risk : historique, paramétrique, Monte Carlo
-- [ ] **Jour 77** — Expected Shortfall et backtesting de VaR (Kupiec, Christoffersen)
-- [ ] **Jour 78** — Théorie des valeurs extrêmes : POT et loi de Pareto généralisée
-- [ ] **Jour 79** — Copules : modéliser la dépendance entre actifs
-- [ ] **Jour 80** — Stress tests et scénarios historiques sur un book d'options
-- [ ] **Jour 81** — Risque de liquidité et impact de marché : modèle d'Almgren-Chriss
-- [ ] **Jour 82** — Risque de contrepartie : exposition future et introduction à la CVA
-- [ ] **Jour 83** — Cadre réglementaire : sensibilités FRTB et SIMM
-- [ ] **Jour 84** — Construire un tableau de bord de risque
-- [ ] **Jour 85** — 🧩 Projet : système de risque d'un portefeuille actions et options
+- [ ] **Jour 71** — Delta : dérivation, profils selon le spot et la maturité
+- [ ] **Jour 72** — Gamma et convexité
+- [ ] **Jour 73** — Vega et sensibilité à la volatilité
+- [ ] **Jour 74** — Theta, rho et arbitrage theta-gamma du P&L
+- [ ] **Jour 75** — Greeks de second ordre : vanna, volga, charm
+- [ ] **Jour 76** — Greeks numériques : différences finies, pathwise, likelihood ratio
+- [ ] **Jour 77** — Delta hedging discret : simulation et erreur de couverture
+- [ ] **Jour 78** — Hedging delta-gamma et delta-vega
+- [ ] **Jour 79** — Attribution du P&L d'un book d'options par greek
+- [ ] **Jour 80** — Volatilité réalisée vs implicite : variance risk premium
+- [ ] **Jour 81** — Stratégies d'options : spreads, straddles, strangles, butterflies, condors
+- [ ] **Jour 82** — Backtest : covered call et put protectif
+- [ ] **Jour 83** — Backtest : vente de volatilité (short straddle, short strangle)
+- [ ] **Jour 84** — Risque d'un book d'options : VaR, stress tests sur spot et vol
+- [ ] **Jour 85** — 🧩 Projet : gérer un book d'options sur un mois simulé
 
-### Bloc 8 — Modèles avancés et quant expert (jours 86–100)
+### Bloc 8 — Modèles avancés et stratégies quant (jours 86–100)
 
 - [ ] **Jour 86** — Volatilité locale : formule de Dupire
 - [ ] **Jour 87** — Modèle de Heston : simulation et pricing par transformée de Fourier
@@ -153,9 +153,9 @@ jupyter lab
 - [ ] **Jour 92** — Produits structurés equity : reverse convertible et autocall
 - [ ] **Jour 93** — Variance swaps et indice VIX
 - [ ] **Jour 94** — Dispersion et corrélation implicite
-- [ ] **Jour 95** — Microstructure : carnet d'ordres, spread, market making d'Avellaneda-Stoikov
-- [ ] **Jour 96** — Machine learning I : features, labels, validation croisée purgée
-- [ ] **Jour 97** — Machine learning II : gradient boosting pour prédire les rendements, et ses pièges
-- [ ] **Jour 98** — Backtest de stratégies de volatilité : covered call, put protectif, short straddle
+- [ ] **Jour 95** — Arbitrage statistique : eigen-portfolios par ACP
+- [ ] **Jour 96** — Microstructure : carnet d'ordres et market making d'Avellaneda-Stoikov
+- [ ] **Jour 97** — Machine learning I : features, labels, validation croisée purgée
+- [ ] **Jour 98** — Machine learning II : gradient boosting pour prédire les rendements, et ses pièges
 - [ ] **Jour 99** — Performance du code : vectorisation avancée et Numba pour le pricing
-- [ ] **Jour 100** — 🏁 Projet final : mini-desk quant (pricing, hedging, risque et stratégie)
+- [ ] **Jour 100** — 🏁 Projet final : mini-desk quant (stratégie, pricing, hedging et risque)
