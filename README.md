@@ -26,7 +26,7 @@ jupyter lab
 
 ### Bloc 1 — Les librairies essentielles appliquées à la finance (jours 1–12)
 
-- [x] **Jour 1** — Anatomie des données de marché : OHLCV, Close vs Adj Close, rendements simples et log *(pandas, yfinance)*
+- [x] **Jour 1** — [Anatomie des données de marché](001_anatomie_donnees_marche.ipynb) : OHLCV, Close vs Adj Close, rendements simples et log *(pandas, yfinance)*
 - [ ] **Jour 2** — Python express pour la finance : types, fonctions, classes — un mini-portefeuille en objets
 - [ ] **Jour 3** — NumPy I : vectorisation, broadcasting, rendements, volatilité et matrice de covariance
 - [ ] **Jour 4** — NumPy II : nombres aléatoires, lois usuelles, simulation de trajectoires de prix
