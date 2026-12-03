@@ -1,0 +1,10 @@
+.cache/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+*.csv
+*.parquet
+.claude/settings.local.json
