@@ -11,9 +11,9 @@ Le programme complet est dans `README.md` (section « Programme ») : c'est la s
 
 ## Format des notebooks
 
-- **Nom de fichier** : `day_XXX_nom_de_la_notion.ipynb` à la racine (numéro sur 3 chiffres, snake_case, sans accents). Exemple : `day_001_anatomie_donnees_marche.ipynb`.
-- **Langue** : tout en français (texte, commentaires, titres de graphiques, noms d'axes). Les noms de variables Python peuvent rester en anglais.
-- **Structure type** (s'inspirer du jour 1) :
+- **Nom de fichier** : `XXX_nom_de_la_notion.ipynb` à la racine (numéro sur 3 chiffres, snake_case, sans accents). Exemple : `001_anatomie_donnees_marche.ipynb`.
+- **Langue** : tout en français ; maths en LaTeX avec `$...$` et `$$...$$` (rendu correct sur GitHub) (texte, commentaires, titres de graphiques, noms d'axes). Les noms de variables Python peuvent rester en anglais.
+- **Structure type** (s'inspirer du jour 1, `001_anatomie_donnees_marche.ipynb`) :
   1. Titre `# Jour X — Titre`, sous-titre, et une **question de marché** qui motive la notion.
   2. Installation (`%pip install -q ...`) puis imports et configuration graphique.
   3. Paramètres de l'étude regroupés en haut (ticker, dates, etc.).
