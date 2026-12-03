@@ -1,6 +1,6 @@
 # Python_Finance — Finance de marché & Python, un notebook par jour
 
-Projet personnel d'un stagiaire en salle de marché **equity derivatives**. Chaque jour, une notion de finance de marché est traitée dans un notebook complet, en français : théorie et maths, code Python commenté, graphiques, backtest quand c'est pertinent, et exercices corrigés.
+Projet personnel d'un stagiaire en salle de marché **equity derivatives**. Chaque jour, une notion de finance de marché est traitée dans un notebook complet, en français : théorie et maths, code Python commenté, graphiques, backtest quand c'est pertinent, et une conclusion.
 
 ## Installation
 
@@ -26,11 +26,11 @@ jupyter lab
 
 ### Bloc 1 — Les librairies essentielles appliquées à la finance (jours 1–12)
 
-- [x] **Jour 1** — [Anatomie des données de marché](001_anatomie_donnees_marche.ipynb) : OHLCV, Close vs Adj Close, rendements simples et log *(pandas, yfinance)*
+- [x] **Jour 1** — [Les librairies Python de la finance](001_librairies_python_finance.ipynb) : ce que fait chaque librairie, appliqué à 9 classes d'actifs (action, indice, ETF, change, crypto, or, pétrole, taux, VIX)
 - [ ] **Jour 2** — Python express pour la finance : types, fonctions, classes — un mini-portefeuille en objets
 - [ ] **Jour 3** — NumPy I : vectorisation, broadcasting, rendements, volatilité et matrice de covariance
 - [ ] **Jour 4** — NumPy II : nombres aléatoires, lois usuelles, simulation de trajectoires de prix
-- [ ] **Jour 5** — Pandas I : séries temporelles, index de dates, sélection, nettoyage
+- [ ] **Jour 5** — Pandas I : anatomie des données de marché (OHLCV, Close vs Adj Close, dividendes), index de dates, nettoyage, rendements simples et log
 - [ ] **Jour 6** — Pandas II : multi-actifs, resample, rolling, groupby, fusion
 - [ ] **Jour 7** — Matplotlib et Seaborn : performance base 100, drawdowns, distributions, heatmaps de corrélation
 - [ ] **Jour 8** — Plotly : chandeliers, graphiques interactifs, premier mini-dashboard
