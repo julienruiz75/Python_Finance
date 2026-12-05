@@ -27,7 +27,7 @@ jupyter lab
 ### Bloc 1 — Les librairies essentielles appliquées à la finance (jours 1–12)
 
 - [x] **Jour 1** — [Les librairies Python de la finance](001_librairies_python_finance.ipynb) : ce que fait chaque librairie, appliqué à 9 classes d'actifs (action, indice, ETF, change, crypto, or, pétrole, taux, VIX)
-- [ ] **Jour 2** — Python express pour la finance : types, fonctions, classes — un mini-portefeuille en objets
+- [x] **Jour 2** — [Python express pour la finance](002_python_express_finance.ipynb) : types, fonctions, classes — un mini-portefeuille en objets
 - [ ] **Jour 3** — NumPy I : vectorisation, broadcasting, rendements, volatilité et matrice de covariance
 - [ ] **Jour 4** — NumPy II : nombres aléatoires, lois usuelles, simulation de trajectoires de prix
 - [ ] **Jour 5** — Pandas I : anatomie des données de marché (OHLCV, Close vs Adj Close, dividendes), index de dates, nettoyage, rendements simples et log
