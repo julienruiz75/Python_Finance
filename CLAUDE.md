@@ -24,7 +24,7 @@ Le programme complet est dans `README.md` (section « Programme ») : c'est la s
 
 - **Nom de fichier** : `XXX_nom_de_la_notion.ipynb` à la racine (numéro sur 3 chiffres, snake_case, sans accents, nommé d'après la **notion de finance**). Exemple : `001_marches_financiers_classes_actifs.ipynb`.
 - **Langue** : tout en français (texte, commentaires, titres de graphiques, noms d'axes) ; maths en LaTeX avec `$...$` et `$$...$$`. Les noms de variables Python peuvent rester en anglais.
-- **Structure type** (s'inspirer des jours 1 à 3) :
+- **Structure type** (s'inspirer des jours 1 à 3 : environ 20 à 25 cellules, 3 ou 4 graphiques, une seule notion) :
   1. Titre `# Jour X — <notion de finance>`, sous-titre indiquant l'outil Python du jour, et une **question de marché** qui motive la notion.
   2. Vocabulaire du jour : les termes de marché définis.
   3. Installation (`%pip install -q ...`) puis imports (chaque import commenté) et configuration graphique.

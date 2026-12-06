@@ -39,9 +39,9 @@ Chaque ligne indique la **notion de finance** du jour, puis, en italique, **ce q
 
 ### Bloc 1 — Les marchés et les outils (jours 1–8)
 
-- [x] **Jour 1** — [Les marchés financiers et leurs classes d'actifs](001_marches_financiers_classes_actifs.ipynb) : à quoi servent les marchés, qui y intervient, actions, indices, ETF, change, crypto, matières premières, taux, volatilité · *panorama des librairies : yfinance, pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, statsmodels, scikit-learn*
-- [x] **Jour 2** — [Ordres, positions et P&L](002_ordres_positions_pnl.ipynb) : ordre, notionnel, prix de revient, P&L réalisé et latent, frais, rebalancement d'un portefeuille · *les bases de Python : types, conteneurs, boucles, fonctions, erreurs, classes*
-- [x] **Jour 3** — [Risque et diversification d'un portefeuille](003_risque_diversification_portefeuille.ipynb) : volatilité, covariance, corrélation, risque d'un portefeuille, diversification, contributions au risque · *NumPy : tableaux, vectorisation, broadcasting, algèbre linéaire*
+- [x] **Jour 1** — [Les marchés financiers et leurs classes d'actifs](001_marches_financiers_classes_actifs.ipynb) : à quoi servent les marchés, qui y intervient, 8 classes d'actifs (action, indice, change, crypto, or, pétrole, taux, VIX), rendement, volatilité, drawdown · *premiers outils : yfinance, pandas, NumPy, Matplotlib*
+- [x] **Jour 2** — [Ordres, positions et P&L](002_ordres_positions_pnl.ipynb) : ordre, notionnel, frais, prix de revient, P&L réalisé et latent, poids d'un portefeuille · *les bases de Python : types, listes, dictionnaires, boucles, fonctions, erreurs, classes*
+- [x] **Jour 3** — [Risque et diversification d'un portefeuille](003_risque_diversification_portefeuille.ipynb) : covariance, corrélation, matrice de covariance, risque d'un portefeuille, limite de la diversification · *NumPy : tableaux, vectorisation, broadcasting, produit matriciel*
 - [ ] **Jour 4** — Comment fonctionne un marché : carnet d'ordres, bid/ask, spread, ordres au marché et à cours limité, teneurs de marché, liquidité · *classes, files de priorité, simulation d'un carnet d'ordres*
 - [ ] **Jour 5** — Les actions : capitalisation, dividendes, splits, prix ajusté, rendement total, valorisation (PER) · *pandas I : OHLCV, index de dates, nettoyage*
 - [ ] **Jour 6** — Les indices et les ETF : pondération par capitalisation, par prix ou équipondérée, rebalancement, tracking error · *pandas II : `groupby`, `merge`, `resample`*
