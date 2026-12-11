@@ -43,7 +43,7 @@ Chaque ligne indique la **notion de finance** du jour, puis, en italique, **ce q
 - [x] **Jour 2** — [Ordres, positions et P&L](002_ordres_positions_pnl.ipynb) : ordre, notionnel, frais, prix de revient, P&L réalisé et latent, poids d'un portefeuille · *les bases de Python : types, listes, dictionnaires, boucles, fonctions, erreurs, classes*
 - [x] **Jour 3** — [Risque et diversification d'un portefeuille](003_risque_diversification_portefeuille.ipynb) : covariance, corrélation, matrice de covariance, risque d'un portefeuille, limite de la diversification · *NumPy : tableaux, vectorisation, broadcasting, produit matriciel*
 - [x] **Jour 4** — [Comment fonctionne un marché](004_carnet_ordres_liquidite.ipynb) : carnet d'ordres, bid/ask, spread, ordres au marché et à cours limité, teneurs de marché, liquidité · *classes, files de priorité, simulation d'un carnet d'ordres*
-- [ ] **Jour 5** — Les actions : capitalisation, dividendes, splits, prix ajusté, rendement total, valorisation (PER) · *pandas I : OHLCV, index de dates, nettoyage*
+- [x] **Jour 5** — [Les actions](005_actions_dividendes_splits_valorisation.ipynb) : capitalisation, dividendes, splits, prix ajusté, rendement total, valorisation (PER) · *pandas I : OHLCV, index de dates, nettoyage*
 - [ ] **Jour 6** — Les indices et les ETF : pondération par capitalisation, par prix ou équipondérée, rebalancement, tracking error · *pandas II : `groupby`, `merge`, `resample`*
 - [ ] **Jour 7** — Rendement et risque d'un actif : distributions, moments, queues épaisses, Jarque-Bera, QQ-plot · *`scipy.stats`, Seaborn*
 - [ ] **Jour 8** — Mesurer une performance : Sharpe, Sortino, Calmar, information ratio, drawdowns (profondeur, durée, récupération) · *écrire son propre module `utils.py`*
