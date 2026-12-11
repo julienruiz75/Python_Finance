@@ -52,7 +52,7 @@ Le programme complet est dans `README.md` (section « Programme ») : c'est la s
 
 - **Règle n°1 : ne jamais mentionner Claude ni une IA**, ni dans les commits (pas de ligne `Co-Authored-By`), ni dans les PR, ni dans le README, ni dans les notebooks.
 - Branche `main`, remote `origin`.
-- Un commit par jour, message en français : `Jour X : <titre de la notion>`.
+- Plusieurs commits par jour, poussés au fur et à mesure (environ toutes les 2 cellules du notebook) : la notebook est construite progressivement, chaque commit ajoute un bloc de cellules exécutées, message en français : `Jour X : <bloc ajouté>` (par exemple `Jour 6 : vocabulaire du jour`). Le dernier commit coche le jour dans le README.
 - Ne pas committer `.cache/`, les checkpoints ni les données téléchargées.
 - Push sur `origin main` après vérification.
 
