@@ -7,7 +7,7 @@ Tout est rédigé en français ; les termes techniques usuels (delta, smile, mar
 
 ## Avancement
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **4 / 365** jours (1.1%)
+`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **5 / 365** jours (1.4%)
 
 ## Les cinq niveaux
 
@@ -29,6 +29,7 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 | 002 | [Qu'est-ce qu'un marché financier ?](notebooks/mois_01/jour_002_marche-financier.ipynb) | Bases | Buy-side / sell-side, primaire / secondaire, OTC vs bourse, rôle d'un trader |
 | 003 | [Les classes d'actifs](notebooks/mois_01/jour_003_classes-actifs.ipynb) | Bases | Actions, taux, FX, matières premières, crédit, crypto ; tailles de marché |
 | 004 | [Récupérer et manipuler des prix](notebooks/mois_01/jour_004_recuperer-manipuler-prix.ipynb) | Bases | OHLCV, index temporel pandas, resampling, données manquantes |
+| 005 | [Rendements simples vs log](notebooks/mois_01/jour_005_rendements-simples-vs-log.ipynb) | Bases | r = P_t/P_{t-1} − 1 ; ln(P_t/P_{t-1}) ; additivité temporelle |
 
 ## Structure de chaque notebook
 
