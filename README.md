@@ -4,6 +4,7 @@ Un notebook Jupyter par jour pendant 365 jours. Chaque notebook est **un cours c
 
 Tout est rédigé en français ; les termes techniques usuels (delta, smile, market making…) restent en anglais.
 
+![Aperçu](docs/apercu.png)
 
 ## Avancement
 
