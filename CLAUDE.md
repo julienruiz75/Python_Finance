@@ -34,8 +34,9 @@ Le programme complet (365 jours) est dans `PLAN.md` : c'est la source de vérit�
   7. **Graphiques** matplotlib soignés (plotly si l'interactivité apporte quelque chose) : titres, sous-titres, étiquettes directes, palette du projet.
   8. **Backtest** quand la notion s'y prête, sans biais d'anticipation (signaux décalés avec `shift(1)`), avec coûts de transaction et comparaison à un benchmark.
   9. Interprétation des résultats, avec un regard « desk » : comment ça s'utilise en salle de marché.
-  10. Vérifications (`assert`) sur les relations clés.
-  11. **Conclusion** « À retenir » (tableaux récapitulatifs + points clés), puis l'annonce du jour suivant. **Pas d'exercices.**
+  10. **La finance en vrai** : un épisode de marché réel **directement lié à la notion du jour** (par exemple, pour la volatilité : le Volmageddon de février 2018), raconté comme un mécanisme : le contexte, ce qui s'est passé étape par étape, pourquoi la notion du jour l'explique, les conséquences et ce que les desks ont changé ensuite. Avec des chiffres datés, et si possible illustré par les données ou le code du notebook. Pas d'anecdote ni de liste de faits sans lien avec la notion.
+  11. Vérifications (`assert`) sur les relations clés.
+  12. **Conclusion** « À retenir » (tableaux récapitulatifs + points clés), puis l'annonce du jour suivant. **Pas d'exercices.**
 - **Données** : réelles via `yfinance` quand c'est possible (cache dans `.cache/`, gérer l'échec du téléchargement proprement). Données simulées si aucune source gratuite n'existe (par exemple pour les surfaces de volatilité), en le disant explicitement.
 - Le notebook doit tourner de bout en bout sur un kernel propre.
 
