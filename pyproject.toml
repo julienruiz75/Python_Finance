@@ -1,0 +1,12 @@
+[project]
+name = "quantlib"
+version = "0.1.0"
+description = "Fonctions réutilisées par les notebooks du parcours 365 jours"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

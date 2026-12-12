@@ -1,0 +1,366 @@
+Jour,Niveau,Mois,Semaine,Thème du mois,Notebook,Notions & maths,Visualisation phare,Statut,Fichier
+1,Bases,1,1,Fondamentaux des marchés & stack Python,"Les outils du quant : Python, Jupyter, Git","Environnement, notebooks, versionnage, style graphique","Tableau de bord de l'environnement : un même graphique en style par défaut puis avec le thème du projet, frise Git des versions",À faire,notebooks/mois_01/jour_001_outils-quant-python-jupyter-git.ipynb
+2,Bases,1,1,Fondamentaux des marchés & stack Python,Qu'est-ce qu'un marché financier ?,"Buy-side / sell-side, primaire / secondaire, OTC vs bourse, rôle d'un trader",Carte des acteurs du marché (flux primaire / secondaire) et volumes échangés d'une action autour d'une introduction en bourse,À faire,notebooks/mois_01/jour_002_marche-financier.ipynb
+3,Bases,1,1,Fondamentaux des marchés & stack Python,Les classes d'actifs,"Actions, taux, FX, matières premières, crédit, crypto ; tailles de marché",Treemap des tailles de marché par classe d'actifs et performances cumulées base 100 d'un actif représentatif de chaque classe,À faire,notebooks/mois_01/jour_003_classes-actifs.ipynb
+4,Bases,1,1,Fondamentaux des marchés & stack Python,Récupérer et manipuler des prix,"OHLCV, index temporel pandas, resampling, données manquantes","Chandeliers OHLCV avec volumes, resampling jour → semaine → mois et visualisation des données manquantes",À faire,notebooks/mois_01/jour_004_recuperer-manipuler-prix.ipynb
+5,Bases,1,1,Fondamentaux des marchés & stack Python,Rendements simples vs log,r = P_t/P_{t-1} − 1 ; ln(P_t/P_{t-1}) ; additivité temporelle,"Rendements simples vs log : écart en fonction de la taille du mouvement, additivité temporelle sur une série réelle",À faire,notebooks/mois_01/jour_005_rendements-simples-vs-log.ipynb
+6,Bases,1,1,Fondamentaux des marchés & stack Python,Valeur temps de l'argent,"Capitalisation discrète/continue, (1+r)^n, e^{rT}, VAN, TRI","Croissance d'un capital selon la fréquence de capitalisation jusqu'au continu, profil VAN(taux) et TRI",À faire,notebooks/mois_01/jour_006_valeur-temps-argent.ipynb
+7,Bases,1,1,Fondamentaux des marchés & stack Python,Panorama des produits dérivés,"Forwards, futures, options, swaps : rôle, usages, tailles de marché",Payoffs comparés forward / future / call / put / swap et notionnels des dérivés OTC par classe d'actifs,À faire,notebooks/mois_01/jour_007_panorama-produits-derives.ipynb
+8,Bases,1,2,Fondamentaux des marchés & stack Python,"Actions, dividendes et indices","Prix ajusté, splits, indice pondéré par capitalisation","Prix brut vs prix ajusté autour d'un split et d'un dividende, construction d'un indice pondéré par capitalisation",À faire,notebooks/mois_01/jour_008_actions-dividendes-indices.ipynb
+9,Bases,1,2,Fondamentaux des marchés & stack Python,Le carnet d'ordres et les types d'ordres,"Bid/ask, ordre limite, marché, stop, priorité prix-temps",Carnet d'ordres en profondeur (escaliers bid/ask) et animation d'exécution d'un ordre au marché,À faire,notebooks/mois_01/jour_009_carnet-ordres-types-ordres.ipynb
+10,Bases,1,2,Fondamentaux des marchés & stack Python,Coûts de transaction,"Demi-spread, slippage, commission, impact","Décomposition du coût total d'un ordre (demi-spread, slippage, commission, impact) selon sa taille",À faire,notebooks/mois_01/jour_010_couts-transaction.ipynb
+11,Bases,1,2,Fondamentaux des marchés & stack Python,Volatilité historique,"Écart-type annualisé σ√252, fenêtres glissantes, EWMA",Volatilité glissante 21j / 63j vs EWMA sur un indice actions,À faire,notebooks/mois_01/jour_011_volatilite-historique.ipynb
+12,Bases,1,2,Fondamentaux des marchés & stack Python,Covariance et corrélation,"Matrice Σ, Pearson vs Spearman, corrélation glissante",Heatmap de corrélation et corrélation glissante entre actions et obligations,À faire,notebooks/mois_01/jour_012_covariance-correlation.ipynb
+13,Bases,1,2,Fondamentaux des marchés & stack Python,"Vente à découvert, levier et marge","P&L long/short, appel de marge, coût d'emprunt",P&L long vs short et trajectoire du compte sur marge avec appel de marge,À faire,notebooks/mois_01/jour_013_vente-decouvert-levier-marge.ipynb
+14,Bases,1,2,Fondamentaux des marchés & stack Python,Ratio de Sharpe et mesures de base,"Sharpe, rendement ajusté du risque, annualisation",Nuage rendement / volatilité de plusieurs actifs avec iso-lignes de Sharpe,À faire,notebooks/mois_01/jour_014_ratio-sharpe-mesures-base.ipynb
+15,Bases,1,3,Fondamentaux des marchés & stack Python,Forwards : pricing par arbitrage,"F = S·e^{(r−q)T}, cash-and-carry","Prix forward en fonction de la maturité et du taux, schéma cash-and-carry",À faire,notebooks/mois_01/jour_015_forwards-pricing-par-arbitrage.ipynb
+16,Bases,1,3,Fondamentaux des marchés & stack Python,"Futures : marking-to-market, base, roll","Base F − S, contango / backwardation",Convergence de la base à l'échéance et courbes de futures en contango / backwardation,À faire,notebooks/mois_01/jour_016_futures-marking-to-market-base.ipynb
+17,Bases,1,3,Fondamentaux des marchés & stack Python,Swaps de taux : introduction,"Jambe fixe / variable, valeur d'un swap",Flux d'un swap de taux (jambe fixe vs variable) dans le temps,À faire,notebooks/mois_01/jour_017_swaps-taux-introduction.ipynb
+18,Bases,1,3,Fondamentaux des marchés & stack Python,Options : calls et puts,"Payoff max(S−K,0), prime, moneyness, vocabulaire",Payoff et P&L d'un call et d'un put selon la moneyness,À faire,notebooks/mois_01/jour_018_options-calls-puts.ipynb
+19,Bases,1,3,Fondamentaux des marchés & stack Python,Stratégies optionnelles,"Spreads, straddle, strangle, butterfly, condor",Galerie interactive des payoffs de stratégies optionnelles,À faire,notebooks/mois_01/jour_019_strategies-optionnelles.ipynb
+20,Bases,1,3,Fondamentaux des marchés & stack Python,Parité call-put et bornes d'arbitrage,"C − P = S − K·e^{−rT}, bornes inf/sup",Vérification empirique de la parité call-put et bornes d'arbitrage,À faire,notebooks/mois_01/jour_020_parite-call-put-bornes-arbitrage.ipynb
+21,Bases,1,3,Fondamentaux des marchés & stack Python,Absence d'arbitrage et loi du prix unique,"AOA, portefeuilles de réplication, dominance",Portefeuille de réplication et exemple d'arbitrage de dominance,À faire,notebooks/mois_01/jour_021_absence-arbitrage-loi-prix-unique.ipynb
+22,Bases,1,4,Fondamentaux des marchés & stack Python,"Produits de bourse : warrants, turbos, certificats","Levier, ratio (parité), barrière KO, financement","Profil d'un turbo (levier, barrière KO) vs warrant vs certificat",À faire,notebooks/mois_01/jour_022_produits-bourse-warrants-turbos-certificats.ipynb
+23,Bases,1,4,Fondamentaux des marchés & stack Python,Marché des changes,"Cotations, cross, parité des taux couverte F = S(1+r_d)/(1+r_f)",Parité des taux couverte : forward FX théorique vs observé,À faire,notebooks/mois_01/jour_023_marche-changes.ipynb
+24,Bases,1,4,Fondamentaux des marchés & stack Python,Matières premières,"Coût de stockage, convenience yield, F = S·e^{(r+u−y)T}","Courbes de futures pétrole et gaz, convenience yield implicite",À faire,notebooks/mois_01/jour_024_matieres-premieres.ipynb
+25,Bases,1,4,Fondamentaux des marchés & stack Python,ETF : création/rachat et arbitrage,"NAV, prime/décote, rôle des market makers",Prime / décote d'un ETF par rapport à sa NAV dans le temps,À faire,notebooks/mois_01/jour_025_etf-creation-rachat-arbitrage.ipynb
+26,Bases,1,4,Fondamentaux des marchés & stack Python,Benchmarks et tracking,"Tracking error, information ratio",Tracking error glissante d'un fonds vs son benchmark,À faire,notebooks/mois_01/jour_026_benchmarks-tracking.ipynb
+27,Bases,1,4,Fondamentaux des marchés & stack Python,Macro et marchés,"Banques centrales, inflation, calendrier éco, event study",Event study : réaction des marchés autour des annonces de banque centrale,À faire,notebooks/mois_01/jour_027_macro-marches.ipynb
+28,Bases,1,4,Fondamentaux des marchés & stack Python,"Volumes, open interest et positionnement","Lecture des volumes, OI, rapports COT","Volumes, open interest et positionnement COT",À faire,notebooks/mois_01/jour_028_volumes-open-interest-positionnement.ipynb
+29,Bases,1,5,Fondamentaux des marchés & stack Python,Python pro pour la finance,"Fonctions, classes, typage, dataclasses, pytest",Architecture d'un petit module de pricing testé,À faire,notebooks/mois_01/jour_029_python-pro-finance.ipynb
+30,Bases,1,5,Fondamentaux des marchés & stack Python,Compensation et risque de contrepartie,"Chambres de compensation (CCP), marges initiales et de variation, défaut",Flux de marges initiales et de variation d'une chambre de compensation,À faire,notebooks/mois_01/jour_030_compensation-risque-contrepartie.ipynb
+31,Bases,2,5,"Probabilités, statistiques & séries temporelles",Probabilités et Bayes,"Espace probabilisé, conditionnement, formule de Bayes",,À faire,notebooks/mois_02/jour_031_probabilites-bayes.ipynb
+32,Bases,2,5,"Probabilités, statistiques & séries temporelles",Lois discrètes,"Bernoulli, binomiale, Poisson ; E[X], Var[X]",,À faire,notebooks/mois_02/jour_032_lois-discretes.ipynb
+33,Bases,2,5,"Probabilités, statistiques & séries temporelles",Lois continues,"Normale, lognormale, exponentielle ; densité, CDF",,À faire,notebooks/mois_02/jour_033_lois-continues.ipynb
+34,Bases,2,5,"Probabilités, statistiques & séries temporelles",Moments : skew et kurtosis,"Moments d'ordre 3 et 4, interprétation en finance",,À faire,notebooks/mois_02/jour_034_moments-skew-kurtosis.ipynb
+35,Bases,2,5,"Probabilités, statistiques & séries temporelles",Loi des grands nombres et TCL,"Convergence en loi, vitesse √n",,À faire,notebooks/mois_02/jour_035_loi-grands-nombres-tcl.ipynb
+36,Bases,2,6,"Probabilités, statistiques & séries temporelles",Queues épaisses,"Student-t, QQ-plot, Jarque-Bera, crashs",,À faire,notebooks/mois_02/jour_036_queues-epaisses.ipynb
+37,Bases,2,6,"Probabilités, statistiques & séries temporelles",Fonctions génératrices et caractéristiques,"MGF, fonction caractéristique, moments",,À faire,notebooks/mois_02/jour_037_fonctions-generatrices-caracteristiques.ipynb
+38,Bases,2,6,"Probabilités, statistiques & séries temporelles",Estimation : MLE et méthode des moments,"Log-vraisemblance, propriétés asymptotiques",,À faire,notebooks/mois_02/jour_038_estimation-mle-methode-moments.ipynb
+39,Bases,2,6,"Probabilités, statistiques & séries temporelles",Intervalles de confiance et bootstrap,"Rééchantillonnage, IC percentile",,À faire,notebooks/mois_02/jour_039_intervalles-confiance-bootstrap.ipynb
+40,Bases,2,6,"Probabilités, statistiques & séries temporelles",Tests d'hypothèse,"p-value, erreurs I/II, puissance, tests multiples",,À faire,notebooks/mois_02/jour_040_tests-hypothese.ipynb
+41,Bases,2,6,"Probabilités, statistiques & séries temporelles",Régression linéaire (OLS),"β = (X'X)⁻¹X'y, R², hypothèses",,À faire,notebooks/mois_02/jour_041_regression-lineaire-ols.ipynb
+42,Bases,2,6,"Probabilités, statistiques & séries temporelles",Bêta et CAPM empirique,"Régression sur le marché, alpha de Jensen",,À faire,notebooks/mois_02/jour_042_beta-capm-empirique.ipynb
+43,Bases,2,7,"Probabilités, statistiques & séries temporelles",Diagnostic de régression,"Hétéroscédasticité, autocorrélation, Newey-West",,À faire,notebooks/mois_02/jour_043_diagnostic-regression.ipynb
+44,Bases,2,7,"Probabilités, statistiques & séries temporelles",Espérance conditionnelle,"E[X|Y], tour property, meilleur prédicteur",,À faire,notebooks/mois_02/jour_044_esperance-conditionnelle.ipynb
+45,Bases,2,7,"Probabilités, statistiques & séries temporelles",Algèbre linéaire pour la finance,"Valeurs/vecteurs propres, décomposition spectrale, Cholesky",,À faire,notebooks/mois_02/jour_045_algebre-lineaire-finance.ipynb
+46,Bases,2,7,"Probabilités, statistiques & séries temporelles",ACP sur la courbe des taux,"Level, slope, curvature ; variance expliquée",,À faire,notebooks/mois_02/jour_046_acp-sur-courbe-taux.ipynb
+47,Bases,2,7,"Probabilités, statistiques & séries temporelles",Copules et dépendance,"Gaussienne, Student, Clayton ; dépendance de queue",,À faire,notebooks/mois_02/jour_047_copules-dependance.ipynb
+48,Bases,2,7,"Probabilités, statistiques & séries temporelles",Stationnarité,"Racine unitaire, test ADF, différenciation",,À faire,notebooks/mois_02/jour_048_stationnarite.ipynb
+49,Bases,2,7,"Probabilités, statistiques & séries temporelles",Autocorrélation,"ACF / PACF, Ljung-Box",,À faire,notebooks/mois_02/jour_049_autocorrelation.ipynb
+50,Bases,2,8,"Probabilités, statistiques & séries temporelles","Modèles AR, MA, ARMA","Équations, identification, prévision",,À faire,notebooks/mois_02/jour_050_modeles-ar-ma-arma.ipynb
+51,Bases,2,8,"Probabilités, statistiques & séries temporelles",Bruit blanc et marche aléatoire,"Processus i.i.d., marche aléatoire, efficience faible",,À faire,notebooks/mois_02/jour_051_bruit-blanc-marche-aleatoire.ipynb
+52,Bases,2,8,"Probabilités, statistiques & séries temporelles",Clustering de volatilité et ARCH,"ε²_t, effets ARCH, test d'Engle",,À faire,notebooks/mois_02/jour_052_clustering-volatilite-arch.ipynb
+53,Bases,2,8,"Probabilités, statistiques & séries temporelles","GARCH(1,1)","σ²_t = ω + α·ε²_{t−1} + β·σ²_{t−1}, estimation MLE",,À faire,notebooks/mois_02/jour_053_garch-1-1.ipynb
+54,Bases,2,8,"Probabilités, statistiques & séries temporelles",GARCH asymétriques,"EGARCH, GJR, effet de levier",,À faire,notebooks/mois_02/jour_054_garch-asymetriques.ipynb
+55,Bases,2,8,"Probabilités, statistiques & séries temporelles",Volatilité réalisée intraday,"RV = Σ r²_intra, bruit de microstructure",,À faire,notebooks/mois_02/jour_055_volatilite-realisee-intraday.ipynb
+56,Bases,2,8,"Probabilités, statistiques & séries temporelles",Monte Carlo : bases,"Générateurs pseudo-aléatoires, erreur en 1/√N",,À faire,notebooks/mois_02/jour_056_monte-carlo-bases.ipynb
+57,Bases,2,9,"Probabilités, statistiques & séries temporelles",Simuler des variables aléatoires,"Inversion de la CDF, Box-Muller, acceptation-rejet",,À faire,notebooks/mois_02/jour_057_simuler-variables-aleatoires.ipynb
+58,Bases,2,9,"Probabilités, statistiques & séries temporelles",Optimisation numérique,"Newton, gradient, contraintes (scipy)",,À faire,notebooks/mois_02/jour_058_optimisation-numerique.ipynb
+59,Bases,2,9,"Probabilités, statistiques & séries temporelles",Chaînes de Markov en finance,"Matrices de transition, notations de crédit, régimes",,À faire,notebooks/mois_02/jour_059_chaines-markov-finance.ipynb
+60,Intermédiaire,3,9,Taux & fixed income,Taux d'intérêt et conventions,"Simple, composé, continu ; ACT/360, 30/360",,À faire,notebooks/mois_03/jour_060_taux-interet-conventions.ipynb
+61,Intermédiaire,3,9,Taux & fixed income,Pricing d'une obligation,"P = Σ C/(1+y)^t + N/(1+y)^T, prix clean/dirty",,À faire,notebooks/mois_03/jour_061_pricing-obligation.ipynb
+62,Intermédiaire,3,9,Taux & fixed income,Rendement à maturité (YTM),Solveur Newton-Raphson,,À faire,notebooks/mois_03/jour_062_rendement-maturite-ytm.ipynb
+63,Intermédiaire,3,9,Taux & fixed income,Duration,"Macaulay, modifiée, D = −(1/P)·dP/dy",,À faire,notebooks/mois_03/jour_063_duration.ipynb
+64,Intermédiaire,3,10,Taux & fixed income,Convexité,P ≈ P₀(1 − D·Δy + ½·C·Δy²),,À faire,notebooks/mois_03/jour_064_convexite.ipynb
+65,Intermédiaire,3,10,Taux & fixed income,Courbe des taux : formes et interprétation,"Pentification, inversion, théories (anticipations, prime de terme)",,À faire,notebooks/mois_03/jour_065_courbe-taux-formes-interpretation.ipynb
+66,Intermédiaire,3,10,Taux & fixed income,DV01 et couverture obligataire,"DV01, ratio de couverture",,À faire,notebooks/mois_03/jour_066_dv01-couverture-obligataire.ipynb
+67,Intermédiaire,3,10,Taux & fixed income,Courbe zéro-coupon par bootstrapping,"Facteurs d'actualisation, taux zéro",,À faire,notebooks/mois_03/jour_067_courbe-zero-coupon-par-bootstrapping.ipynb
+68,Intermédiaire,3,10,Taux & fixed income,Interpolation de courbe,"Linéaire, splines cubiques, log-DF",,À faire,notebooks/mois_03/jour_068_interpolation-courbe.ipynb
+69,Intermédiaire,3,10,Taux & fixed income,Nelson-Siegel-Svensson,"Paramètres β0..β3, τ, calibration",,À faire,notebooks/mois_03/jour_069_nelson-siegel-svensson.ipynb
+70,Intermédiaire,3,10,Taux & fixed income,Taux forwards et FRA,"f(t₁,t₂), pricing d'un FRA",,À faire,notebooks/mois_03/jour_070_taux-forwards-fra.ipynb
+71,Intermédiaire,3,11,Taux & fixed income,Swaps de taux : pricing,"Taux par, valeur MtM",,À faire,notebooks/mois_03/jour_071_swaps-taux-pricing.ipynb
+72,Intermédiaire,3,11,Taux & fixed income,"Taux de référence : €STR, SOFR, EURIBOR","Réforme IBOR, taux overnight composés",,À faire,notebooks/mois_03/jour_072_taux-reference-str-sofr-euribor.ipynb
+73,Intermédiaire,3,11,Taux & fixed income,Multi-courbes et actualisation OIS,"Post-2008, basis, CSA",,À faire,notebooks/mois_03/jour_073_multi-courbes-actualisation-ois.ipynb
+74,Intermédiaire,3,11,Taux & fixed income,Risque de taux d'un swap,"DV01, key rate durations",,À faire,notebooks/mois_03/jour_074_risque-taux-swap.ipynb
+75,Intermédiaire,3,11,Taux & fixed income,Stratégies de courbe,"Steepener, flattener, butterfly",,À faire,notebooks/mois_03/jour_075_strategies-courbe.ipynb
+76,Intermédiaire,3,11,Taux & fixed income,"Caps, floors et swaptions","Black 76, Bachelier (normal)",,À faire,notebooks/mois_03/jour_076_caps-floors-swaptions.ipynb
+77,Intermédiaire,3,11,Taux & fixed income,Modèle de Vasicek,"dr = a(b − r)dt + σdW, formule ZC",,À faire,notebooks/mois_03/jour_077_modele-vasicek.ipynb
+78,Intermédiaire,3,12,Taux & fixed income,Modèle CIR,"dr = a(b − r)dt + σ√r dW, condition de Feller",,À faire,notebooks/mois_03/jour_078_modele-cir.ipynb
+79,Intermédiaire,3,12,Taux & fixed income,Modèles de taux : panorama,"Short rate vs modèles de marché (HJM, LMM)",,À faire,notebooks/mois_03/jour_079_modeles-taux-panorama.ipynb
+80,Intermédiaire,3,12,Taux & fixed income,Hull-White et arbre trinomial,"θ(t), ajustement à la courbe initiale",,À faire,notebooks/mois_03/jour_080_hull-white-arbre-trinomial.ipynb
+81,Intermédiaire,3,12,Taux & fixed income,Inflation,"Obligations indexées, breakeven",,À faire,notebooks/mois_03/jour_081_inflation.ipynb
+82,Intermédiaire,3,12,Taux & fixed income,Risque de crédit,"Spread, probabilité de défaut, recovery, survie e^{−λt}",,À faire,notebooks/mois_03/jour_082_risque-credit.ipynb
+83,Intermédiaire,3,12,Taux & fixed income,CDS,"Jambe prime / protection, bootstrapping des hazard rates",,À faire,notebooks/mois_03/jour_083_cds.ipynb
+84,Intermédiaire,3,12,Taux & fixed income,Obligations convertibles (intro),"Plancher obligataire, option de conversion",,À faire,notebooks/mois_03/jour_084_obligations-convertibles-intro.ipynb
+85,Intermédiaire,3,13,Taux & fixed income,"Repo, financement et carry","Repo, haircut, carry & roll-down",,À faire,notebooks/mois_03/jour_085_repo-financement-carry.ipynb
+86,Intermédiaire,3,13,Taux & fixed income,Notations et migration de crédit,"Agences, matrices de migration",,À faire,notebooks/mois_03/jour_086_notations-migration-credit.ipynb
+87,Intermédiaire,3,13,Taux & fixed income,Spreads souverains européens,"Spreads vs Bund, risque de fragmentation",,À faire,notebooks/mois_03/jour_087_spreads-souverains-europeens.ipynb
+88,Intermédiaire,3,13,Taux & fixed income,Politique monétaire et courbe,"QE, forward guidance, anticipations",,À faire,notebooks/mois_03/jour_088_politique-monetaire-courbe.ipynb
+89,Intermédiaire,3,13,Taux & fixed income,Asset swaps et z-spread,"Spread d'asset swap, z-spread, comparaison au CDS",,À faire,notebooks/mois_03/jour_089_asset-swaps-z-spread.ipynb
+90,Intermédiaire,3,13,Taux & fixed income,Futures sur taux : Bund et CTD,"Facteur de conversion, cheapest-to-deliver, basis trading",,À faire,notebooks/mois_03/jour_090_futures-sur-taux-bund-ctd.ipynb
+91,Intermédiaire,4,13,Calcul stochastique & pricing,De la marche aléatoire au brownien,"Limite d'échelle, propriétés",,À faire,notebooks/mois_04/jour_091_marche-aleatoire-au-brownien.ipynb
+92,Intermédiaire,4,14,Calcul stochastique & pricing,Propriétés du mouvement brownien,"Variation quadratique, non-différentiabilité",,À faire,notebooks/mois_04/jour_092_proprietes-mouvement-brownien.ipynb
+93,Intermédiaire,4,14,Calcul stochastique & pricing,Intégrale d'Itô,"Sommes de Riemann non anticipatives, isométrie",,À faire,notebooks/mois_04/jour_093_integrale-ito.ipynb
+94,Intermédiaire,4,14,Calcul stochastique & pricing,Lemme d'Itô,df = f'dX + ½f''d⟨X⟩,,À faire,notebooks/mois_04/jour_094_lemme-ito.ipynb
+95,Intermédiaire,4,14,Calcul stochastique & pricing,Mouvement brownien géométrique,"dS = μS dt + σS dW, solution lognormale",,À faire,notebooks/mois_04/jour_095_mouvement-brownien-geometrique.ipynb
+96,Intermédiaire,4,14,Calcul stochastique & pricing,Schémas numériques d'EDS,"Euler-Maruyama, Milstein, ordre de convergence",,À faire,notebooks/mois_04/jour_096_schemas-numeriques-eds.ipynb
+97,Intermédiaire,4,14,Calcul stochastique & pricing,Variation totale et quadratique,Pourquoi le calcul classique échoue,,À faire,notebooks/mois_04/jour_097_variation-totale-quadratique.ipynb
+98,Intermédiaire,4,14,Calcul stochastique & pricing,Martingales et probabilité risque-neutre,Pas d'arbitrage ⇔ existence de Q,,À faire,notebooks/mois_04/jour_098_martingales-probabilite-risque-neutre.ipynb
+99,Intermédiaire,4,15,Calcul stochastique & pricing,Girsanov,"Changement de mesure, dérive",,À faire,notebooks/mois_04/jour_099_girsanov.ipynb
+100,Intermédiaire,4,15,Calcul stochastique & pricing,Modèle binomial CRR,"u, d, p risque-neutre, n périodes",,À faire,notebooks/mois_04/jour_100_modele-binomial-crr.ipynb
+101,Intermédiaire,4,15,Calcul stochastique & pricing,Options américaines en binomial,"Exercice anticipé, frontière d'exercice",,À faire,notebooks/mois_04/jour_101_options-americaines-binomial.ipynb
+102,Intermédiaire,4,15,Calcul stochastique & pricing,Dérivation de l'EDP de Black-Scholes,Portefeuille de réplication,,À faire,notebooks/mois_04/jour_102_derivation-edp-black-scholes.ipynb
+103,Intermédiaire,4,15,Calcul stochastique & pricing,Formule de Black-Scholes,"d₁, d₂, N(·), interprétation",,À faire,notebooks/mois_04/jour_103_formule-black-scholes.ipynb
+104,Intermédiaire,4,15,Calcul stochastique & pricing,Black-Scholes : hypothèses et limites,"Vol constante, continuité, frictions",,À faire,notebooks/mois_04/jour_104_black-scholes-hypotheses-limites.ipynb
+105,Intermédiaire,4,15,Calcul stochastique & pricing,Feynman-Kac,Lien EDP ↔ espérance,,À faire,notebooks/mois_04/jour_105_feynman-kac.ipynb
+106,Intermédiaire,4,16,Calcul stochastique & pricing,Différences finies explicites,"Grille, stabilité (CFL)",,À faire,notebooks/mois_04/jour_106_differences-finies-explicites.ipynb
+107,Intermédiaire,4,16,Calcul stochastique & pricing,Implicite et Crank-Nicolson,"Systèmes tridiagonaux, précision",,À faire,notebooks/mois_04/jour_107_implicite-crank-nicolson.ipynb
+108,Intermédiaire,4,16,Calcul stochastique & pricing,Monte Carlo pour options européennes,"Estimateur, IC, convergence",,À faire,notebooks/mois_04/jour_108_monte-carlo-options-europeennes.ipynb
+109,Intermédiaire,4,16,Calcul stochastique & pricing,Réduction de variance,"Antithétique, variables de contrôle, importance sampling",,À faire,notebooks/mois_04/jour_109_reduction-variance.ipynb
+110,Intermédiaire,4,16,Calcul stochastique & pricing,Quasi-Monte Carlo,"Suites de Sobol, discrépance",,À faire,notebooks/mois_04/jour_110_quasi-monte-carlo.ipynb
+111,Intermédiaire,4,16,Calcul stochastique & pricing,Convergence et erreurs numériques,"Biais, variance, ordre de convergence",,À faire,notebooks/mois_04/jour_111_convergence-erreurs-numeriques.ipynb
+112,Intermédiaire,4,16,Calcul stochastique & pricing,Longstaff-Schwartz,Régression pour la valeur de continuation,,À faire,notebooks/mois_04/jour_112_longstaff-schwartz.ipynb
+113,Intermédiaire,4,17,Calcul stochastique & pricing,Black 76 et dividendes discrets,"Options sur futures, saut de dividende",,À faire,notebooks/mois_04/jour_113_black-76-dividendes-discrets.ipynb
+114,Intermédiaire,4,17,Calcul stochastique & pricing,Jump-diffusion de Merton,Poisson + sauts lognormaux,,À faire,notebooks/mois_04/jour_114_jump-diffusion-merton.ipynb
+115,Intermédiaire,4,17,Calcul stochastique & pricing,Processus de Poisson et de Lévy,"Intensité, Variance Gamma",,À faire,notebooks/mois_04/jour_115_processus-poisson-levy.ipynb
+116,Intermédiaire,4,17,Calcul stochastique & pricing,Pricing par FFT (Carr-Madan),"Fonction caractéristique, amortissement",,À faire,notebooks/mois_04/jour_116_pricing-par-fft-carr-madan.ipynb
+117,Intermédiaire,4,17,Calcul stochastique & pricing,Introduction à la calibration,"Fonction objectif, optimiseurs, stabilité",,À faire,notebooks/mois_04/jour_117_introduction-calibration.ipynb
+118,Intermédiaire,4,17,Calcul stochastique & pricing,"Options sur futures, FX et indices","Garman-Kohlhagen, Black 76, dividende continu",,À faire,notebooks/mois_04/jour_118_options-sur-futures-fx-indices.ipynb
+119,Intermédiaire,4,17,Calcul stochastique & pricing,Greeks par Malliavin (intro),"Poids de Malliavin, greeks de payoffs discontinus",,À faire,notebooks/mois_04/jour_119_greeks-par-malliavin-intro.ipynb
+120,Intermédiaire,4,18,Calcul stochastique & pricing,Changement de numéraire et option de Margrabe,"Numéraire, échange de deux actifs",,À faire,notebooks/mois_04/jour_120_changement-numeraire-option-margrabe.ipynb
+121,Avancé,5,18,Greeks & hedging,Delta,"∂V/∂S, interprétation probabiliste",,À faire,notebooks/mois_05/jour_121_delta.ipynb
+122,Avancé,5,18,Greeks & hedging,Gamma,"∂²V/∂S², convexité de la position",,À faire,notebooks/mois_05/jour_122_gamma.ipynb
+123,Avancé,5,18,Greeks & hedging,Vega,"∂V/∂σ, profil selon strike et maturité",,À faire,notebooks/mois_05/jour_123_vega.ipynb
+124,Avancé,5,18,Greeks & hedging,Theta et relation theta-gamma,Θ + ½σ²S²Γ + rSΔ − rV = 0,,À faire,notebooks/mois_05/jour_124_theta-relation-theta-gamma.ipynb
+125,Avancé,5,18,Greeks & hedging,Rho et greeks d'ordre 2,"Vanna, volga, charm, speed",,À faire,notebooks/mois_05/jour_125_rho-greeks-ordre-2.ipynb
+126,Avancé,5,18,Greeks & hedging,Calcul des greeks,"Différences finies, pathwise, AAD",,À faire,notebooks/mois_05/jour_126_calcul-greeks.ipynb
+127,Avancé,5,19,Greeks & hedging,Greeks en fonction du temps et de la moneyness,Comportement près de l'échéance,,À faire,notebooks/mois_05/jour_127_greeks-fonction-temps-moneyness.ipynb
+128,Avancé,5,19,Greeks & hedging,Delta hedging pas à pas,"Réplication dynamique, autofinancement",,À faire,notebooks/mois_05/jour_128_delta-hedging-pas-pas.ipynb
+129,Avancé,5,19,Greeks & hedging,P&L du delta hedging,P&L ≈ ½ΓS²(σ²_réal − σ²_imp)dt,,À faire,notebooks/mois_05/jour_129_p-delta-hedging.ipynb
+130,Avancé,5,19,Greeks & hedging,Hedging discret,Erreur de couverture vs fréquence,,À faire,notebooks/mois_05/jour_130_hedging-discret.ipynb
+131,Avancé,5,19,Greeks & hedging,Hedging avec coûts,"Modèle de Leland, bandes de non-transaction",,À faire,notebooks/mois_05/jour_131_hedging-avec-couts.ipynb
+132,Avancé,5,19,Greeks & hedging,Gamma scalping,"Long gamma, monétiser la vol réalisée",,À faire,notebooks/mois_05/jour_132_gamma-scalping.ipynb
+133,Avancé,5,19,Greeks & hedging,Hedge à vol implicite vs réalisée,Choix de la vol de couverture,,À faire,notebooks/mois_05/jour_133_hedge-vol-implicite-vs-realisee.ipynb
+134,Avancé,5,20,Greeks & hedging,Réplication statique,Payoffs construits à partir de calls et puts,,À faire,notebooks/mois_05/jour_134_replication-statique.ipynb
+135,Avancé,5,20,Greeks & hedging,Greeks de portefeuille,"Agrégation, risque par sous-jacent",,À faire,notebooks/mois_05/jour_135_greeks-portefeuille.ipynb
+136,Avancé,5,20,Greeks & hedging,Neutralité gamma et vega,Couverture avec plusieurs options,,À faire,notebooks/mois_05/jour_136_neutralite-gamma-vega.ipynb
+137,Avancé,5,20,Greeks & hedging,Pin risk et échéance,Gamma explosif près du strike,,À faire,notebooks/mois_05/jour_137_pin-risk-echeance.ipynb
+138,Avancé,5,20,Greeks & hedging,Risk reversals et butterflies,Exposition skew et convexité,,À faire,notebooks/mois_05/jour_138_risk-reversals-butterflies.ipynb
+139,Avancé,5,20,Greeks & hedging,Hedging des produits de bourse côté émetteur,"Warrants/turbos : book émetteur, gap risk",,À faire,notebooks/mois_05/jour_139_hedging-produits-bourse-cote-emetteur.ipynb
+140,Avancé,5,20,Greeks & hedging,Scénarios de stress,Matrice spot × vol,,À faire,notebooks/mois_05/jour_140_scenarios-stress.ipynb
+141,Avancé,5,21,Greeks & hedging,Value at Risk d'options,"Delta-normal, delta-gamma, full revaluation",,À faire,notebooks/mois_05/jour_141_value-at-risk-options.ipynb
+142,Avancé,5,21,Greeks & hedging,P&L explain,"Attribution delta, gamma, vega, theta, résiduel",,À faire,notebooks/mois_05/jour_142_p-explain.ipynb
+143,Avancé,5,21,Greeks & hedging,Sticky strike vs sticky delta,Dynamique du smile et delta,,À faire,notebooks/mois_05/jour_143_sticky-strike-vs-sticky-delta.ipynb
+144,Avancé,5,21,Greeks & hedging,Dividendes et repo,Impact sur forwards et greeks,,À faire,notebooks/mois_05/jour_144_dividendes-repo.ipynb
+145,Avancé,5,21,Greeks & hedging,Hedging en présence de sauts,Limites du delta hedge,,À faire,notebooks/mois_05/jour_145_hedging-presence-sauts.ipynb
+146,Avancé,5,21,Greeks & hedging,Market making d'options,"Edge, quote, inventaire de greeks",,À faire,notebooks/mois_05/jour_146_market-making-options.ipynb
+147,Avancé,5,21,Greeks & hedging,Hedging croisé indice vs actions,"Bêta-hedge, risque de base",,À faire,notebooks/mois_05/jour_147_hedging-croise-indice-vs-actions.ipynb
+148,Avancé,5,22,Greeks & hedging,Hedging d'options américaines,Exercice anticipé et greeks,,À faire,notebooks/mois_05/jour_148_hedging-options-americaines.ipynb
+149,Avancé,5,22,Greeks & hedging,Hedging du vega par la term structure,"Vega pondéré √T, buckets de maturité",,À faire,notebooks/mois_05/jour_149_hedging-vega-par-term-structure.ipynb
+150,Avancé,5,22,Greeks & hedging,Hedging avec futures et ETF,"Risque de base, roll, coût de portage",,À faire,notebooks/mois_05/jour_150_hedging-avec-futures-etf.ipynb
+151,Avancé,5,22,Greeks & hedging,"Vanna, volga et hedging de la vol de vol",Approche vanna-volga,,À faire,notebooks/mois_05/jour_151_vanna-volga-hedging-vol-vol.ipynb
+152,Avancé,6,22,Volatilité,Volatilité implicite,"Inversion de BS : Newton, Brent",,À faire,notebooks/mois_06/jour_152_volatilite-implicite.ipynb
+153,Avancé,6,22,Volatilité,Smile et skew,"Origines : sauts, levier, offre/demande",,À faire,notebooks/mois_06/jour_153_smile-skew.ipynb
+154,Avancé,6,22,Volatilité,Surface de vol à partir de données réelles,"Nettoyage des quotes, moneyness",,À faire,notebooks/mois_06/jour_154_surface-vol-partir-donnees-reelles.ipynb
+155,Avancé,6,23,Volatilité,Arbitrage sur la surface,"Calendar spread, butterfly, densité positive",,À faire,notebooks/mois_06/jour_155_arbitrage-sur-surface.ipynb
+156,Avancé,6,23,Volatilité,Paramétrisation SVI,w(k) = a + b(ρ(k−m) + √((k−m)² + σ²)),,À faire,notebooks/mois_06/jour_156_parametrisation-svi.ipynb
+157,Avancé,6,23,Volatilité,SSVI et interpolation en maturité,Surface sans arbitrage,,À faire,notebooks/mois_06/jour_157_ssvi-interpolation-maturite.ipynb
+158,Avancé,6,23,Volatilité,Densité risque-neutre,"Breeden-Litzenberger, densité implicite",,À faire,notebooks/mois_06/jour_158_densite-risque-neutre.ipynb
+159,Avancé,6,23,Volatilité,Volatilité locale de Dupire,"σ_loc(K,T) à partir des prix",,À faire,notebooks/mois_06/jour_159_volatilite-locale-dupire.ipynb
+160,Avancé,6,23,Volatilité,Simulation sous vol locale,"MC avec σ(S,t)",,À faire,notebooks/mois_06/jour_160_simulation-sous-vol-locale.ipynb
+161,Avancé,6,23,Volatilité,Modèle de Heston : intuition,"Variance stochastique CIR, corrélation ρ",,À faire,notebooks/mois_06/jour_161_modele-heston-intuition.ipynb
+162,Avancé,6,24,Volatilité,Heston : pricing par Fourier,Fonction caractéristique,,À faire,notebooks/mois_06/jour_162_heston-pricing-par-fourier.ipynb
+163,Avancé,6,24,Volatilité,Heston : calibration,"Optimisation, stabilité des paramètres",,À faire,notebooks/mois_06/jour_163_heston-calibration.ipynb
+164,Avancé,6,24,Volatilité,SABR,"Formule de Hagan, β, ρ, ν",,À faire,notebooks/mois_06/jour_164_sabr.ipynb
+165,Avancé,6,24,Volatilité,Dynamique du smile,Comportement des modèles quand le spot bouge,,À faire,notebooks/mois_06/jour_165_dynamique-smile.ipynb
+166,Avancé,6,24,Volatilité,Variance swaps,Réplication par strip d'options (1/K²),,À faire,notebooks/mois_06/jour_166_variance-swaps.ipynb
+167,Avancé,6,24,Volatilité,Volatility swaps,Ajustement de convexité,,À faire,notebooks/mois_06/jour_167_volatility-swaps.ipynb
+168,Avancé,6,24,Volatilité,Calcul du VIX,Méthodologie CBOE,,À faire,notebooks/mois_06/jour_168_calcul-vix.ipynb
+169,Avancé,6,25,Volatilité,Term structure de vol et futures VIX,"Contango, roll yield",,À faire,notebooks/mois_06/jour_169_term-structure-vol-futures-vix.ipynb
+170,Avancé,6,25,Volatilité,Variance risk premium,Vol implicite − réalisée,,À faire,notebooks/mois_06/jour_170_variance-risk-premium.ipynb
+171,Avancé,6,25,Volatilité,Corrélation implicite et dispersion,Vol d'indice vs constituants,,À faire,notebooks/mois_06/jour_171_correlation-implicite-dispersion.ipynb
+172,Avancé,6,25,Volatilité,Vol réalisée : estimateurs,"Parkinson, Garman-Klass, Yang-Zhang",,À faire,notebooks/mois_06/jour_172_vol-realisee-estimateurs.ipynb
+173,Avancé,6,25,Volatilité,Trading de vol,"Straddles delta-hedgés, timing",,À faire,notebooks/mois_06/jour_173_trading-vol.ipynb
+174,Avancé,6,25,Volatilité,Skew trading,"Risk reversals, skew rich/cheap",,À faire,notebooks/mois_06/jour_174_skew-trading.ipynb
+175,Avancé,6,25,Volatilité,Rough volatility (intro),"Exposant de Hurst, fBm",,À faire,notebooks/mois_06/jour_175_rough-volatility-intro.ipynb
+176,Avancé,6,26,Volatilité,Prévision de vol par ML,"HAR, features, gradient boosting",,À faire,notebooks/mois_06/jour_176_prevision-vol-par-ml.ipynb
+177,Avancé,6,26,Volatilité,Vol FX,"Conventions en delta, ATM, RR, BF",,À faire,notebooks/mois_06/jour_177_vol-fx.ipynb
+178,Avancé,6,26,Volatilité,Cas : crash de mars 2020,Déformation des surfaces,,À faire,notebooks/mois_06/jour_178_cas-crash-mars-2020.ipynb
+179,Avancé,6,26,Volatilité,Volatilité et corrélation en crise,"Hausse des corrélations, vol de vol",,À faire,notebooks/mois_06/jour_179_volatilite-correlation-crise.ipynb
+180,Avancé,6,26,Volatilité,Dividendes implicites et dividend swaps,"Dividendes implicites des options, futures sur dividendes",,À faire,notebooks/mois_06/jour_180_dividendes-implicites-dividend-swaps.ipynb
+181,Avancé,6,26,Volatilité,Options sur VIX et vol de vol,"Smile des options VIX, convexité",,À faire,notebooks/mois_06/jour_181_options-sur-vix-vol-vol.ipynb
+182,Avancé,7,26,Exotiques & produits structurés,Options digitales,"Cash-or-nothing, asset-or-nothing, réplication par spread",,À faire,notebooks/mois_07/jour_182_options-digitales.ipynb
+183,Avancé,7,27,Exotiques & produits structurés,Options barrières : formules fermées,"KO/KI, parité in-out",,À faire,notebooks/mois_07/jour_183_options-barrieres-formules-fermees.ipynb
+184,Avancé,7,27,Exotiques & produits structurés,Barrières en Monte Carlo,"Biais de monitoring, correction de Broadie-Glasserman",,À faire,notebooks/mois_07/jour_184_barrieres-monte-carlo.ipynb
+185,Avancé,7,27,Exotiques & produits structurés,Options asiatiques,"Moyenne arithmétique/géométrique, variable de contrôle",,À faire,notebooks/mois_07/jour_185_options-asiatiques.ipynb
+186,Avancé,7,27,Exotiques & produits structurés,Lookbacks,Max/min du chemin,,À faire,notebooks/mois_07/jour_186_lookbacks.ipynb
+187,Avancé,7,27,Exotiques & produits structurés,Compound et chooser,Options sur options,,À faire,notebooks/mois_07/jour_187_compound-chooser.ipynb
+188,Avancé,7,27,Exotiques & produits structurés,Options parisiennes et barrières à fenêtre,Temps passé sous la barrière,,À faire,notebooks/mois_07/jour_188_options-parisiennes-barrieres-fenetre.ipynb
+189,Avancé,7,27,Exotiques & produits structurés,Options multi-actifs,"Worst-of, best-of, corrélation",,À faire,notebooks/mois_07/jour_189_options-multi-actifs.ipynb
+190,Avancé,7,28,Exotiques & produits structurés,Options quanto,Ajustement de dérive par corrélation FX,,À faire,notebooks/mois_07/jour_190_options-quanto.ipynb
+191,Avancé,7,28,Exotiques & produits structurés,Cliquets et forward start,Exposition à la vol forward,,À faire,notebooks/mois_07/jour_191_cliquets-forward-start.ipynb
+192,Avancé,7,28,Exotiques & produits structurés,Greeks des exotiques,"Discontinuités, gamma de barrière",,À faire,notebooks/mois_07/jour_192_greeks-exotiques.ipynb
+193,Avancé,7,28,Exotiques & produits structurés,Autocall : structure,"Coupons, barrière de rappel, protection",,À faire,notebooks/mois_07/jour_193_autocall-structure.ipynb
+194,Avancé,7,28,Exotiques & produits structurés,Autocall : pricing Monte Carlo,"Probabilités de rappel, durée espérée",,À faire,notebooks/mois_07/jour_194_autocall-pricing-monte-carlo.ipynb
+195,Avancé,7,28,Exotiques & produits structurés,Autocall : greeks et risques,"Delta, vega, corrélation, dividendes",,À faire,notebooks/mois_07/jour_195_autocall-greeks-risques.ipynb
+196,Avancé,7,28,Exotiques & produits structurés,Reverse convertible,Obligation + put vendu,,À faire,notebooks/mois_07/jour_196_reverse-convertible.ipynb
+197,Avancé,7,29,Exotiques & produits structurés,Produits à capital garanti,"ZC + call, participation",,À faire,notebooks/mois_07/jour_197_produits-capital-garanti.ipynb
+198,Avancé,7,29,Exotiques & produits structurés,Marge émetteur et fair value,Prix de vente vs valeur théorique,,À faire,notebooks/mois_07/jour_198_marge-emetteur-fair-value.ipynb
+199,Avancé,7,29,Exotiques & produits structurés,Risques d'un book de structurés,"Corrélation, dividendes, vega, skew",,À faire,notebooks/mois_07/jour_199_risques-book-structures.ipynb
+200,Avancé,7,29,Exotiques & produits structurés,Turbos infinis et mini-futures,"Niveau de financement, stop-loss",,À faire,notebooks/mois_07/jour_200_turbos-infinis-mini-futures.ipynb
+201,Avancé,7,29,Exotiques & produits structurés,Warrants : pricing et market making,"Spread, quote presence, smile émetteur",,À faire,notebooks/mois_07/jour_201_warrants-pricing-market-making.ipynb
+202,Avancé,7,29,Exotiques & produits structurés,Market making de produits de bourse,"Quote presence, spreads, couverture du flux",,À faire,notebooks/mois_07/jour_202_market-making-produits-bourse.ipynb
+203,Avancé,7,29,Exotiques & produits structurés,Accumulateurs et TARF,Structures path-dependent à cible,,À faire,notebooks/mois_07/jour_203_accumulateurs-tarf.ipynb
+204,Avancé,7,30,Exotiques & produits structurés,Exotiques à exercice américain,"Bermudéennes, LSM",,À faire,notebooks/mois_07/jour_204_exotiques-exercice-americain.ipynb
+205,Avancé,7,30,Exotiques & produits structurés,Correlation trading,Corrélation implicite des worst-of,,À faire,notebooks/mois_07/jour_205_correlation-trading.ipynb
+206,Avancé,7,30,Exotiques & produits structurés,Stochastic local vol (LSV),"Fonction de levier, calibration",,À faire,notebooks/mois_07/jour_206_stochastic-local-vol-lsv.ipynb
+207,Avancé,7,30,Exotiques & produits structurés,Model risk,"Prix selon modèle : BS, LV, Heston",,À faire,notebooks/mois_07/jour_207_model-risk.ipynb
+208,Avancé,7,30,Exotiques & produits structurés,Déconstruire un term sheet,Lecture et réplication,,À faire,notebooks/mois_07/jour_208_deconstruire-term-sheet.ipynb
+209,Avancé,7,30,Exotiques & produits structurés,Range accruals et produits à coupon conditionnel,"Comptage de jours, digitales en série",,À faire,notebooks/mois_07/jour_209_range-accruals-produits-coupon-conditionnel.ipynb
+210,Avancé,7,30,Exotiques & produits structurés,Réglementation,"PRIIPs, KID, scénarios de performance",,À faire,notebooks/mois_07/jour_210_reglementation.ipynb
+211,Avancé,7,31,Exotiques & produits structurés,Produits hybrides,"Equity-taux, equity-crédit, corrélations croisées",,À faire,notebooks/mois_07/jour_211_produits-hybrides.ipynb
+212,Avancé,7,31,Exotiques & produits structurés,XVA sur produits structurés (intro),"CVA, FVA, impact sur le prix",,À faire,notebooks/mois_07/jour_212_xva-sur-produits-structures-intro.ipynb
+213,Expert,8,31,Portefeuille & gestion des risques,Markowitz,min w'Σw sous contraintes,,À faire,notebooks/mois_08/jour_213_markowitz.ipynb
+214,Expert,8,31,Portefeuille & gestion des risques,Frontière efficiente,"Actif sans risque, tangent portfolio",,À faire,notebooks/mois_08/jour_214_frontiere-efficiente.ipynb
+215,Expert,8,31,Portefeuille & gestion des risques,CAPM et SML,E[R] = r_f + β(E[R_m] − r_f),,À faire,notebooks/mois_08/jour_215_capm-sml.ipynb
+216,Expert,8,31,Portefeuille & gestion des risques,APT et modèles factoriels,"Exposition factorielle, risque spécifique",,À faire,notebooks/mois_08/jour_216_apt-modeles-factoriels.ipynb
+217,Expert,8,31,Portefeuille & gestion des risques,Fama-French 3 et 5 facteurs,Régressions factorielles,,À faire,notebooks/mois_08/jour_217_fama-french-3-5-facteurs.ipynb
+218,Expert,8,32,Portefeuille & gestion des risques,Construire des facteurs,"Value, momentum, quality, low vol",,À faire,notebooks/mois_08/jour_218_construire-facteurs.ipynb
+219,Expert,8,32,Portefeuille & gestion des risques,Facteurs de risque macro,"Inflation, croissance, taux comme facteurs",,À faire,notebooks/mois_08/jour_219_facteurs-risque-macro.ipynb
+220,Expert,8,32,Portefeuille & gestion des risques,Black-Litterman,Équilibre + vues,,À faire,notebooks/mois_08/jour_220_black-litterman.ipynb
+221,Expert,8,32,Portefeuille & gestion des risques,Risk parity,Contributions au risque égales,,À faire,notebooks/mois_08/jour_221_risk-parity.ipynb
+222,Expert,8,32,Portefeuille & gestion des risques,Hierarchical Risk Parity,"Clustering, bisection récursive",,À faire,notebooks/mois_08/jour_222_hierarchical-risk-parity.ipynb
+223,Expert,8,32,Portefeuille & gestion des risques,Shrinkage de covariance,"Ledoit-Wolf, bruit d'estimation",,À faire,notebooks/mois_08/jour_223_shrinkage-covariance.ipynb
+224,Expert,8,32,Portefeuille & gestion des risques,Critère de Kelly,"f* = μ/σ², croissance géométrique",,À faire,notebooks/mois_08/jour_224_critere-kelly.ipynb
+225,Expert,8,33,Portefeuille & gestion des risques,Rebalancement,"Calendaire vs seuils, coûts",,À faire,notebooks/mois_08/jour_225_rebalancement.ipynb
+226,Expert,8,33,Portefeuille & gestion des risques,Coûts de transaction et rotation du portefeuille,"Turnover, optimisation avec coûts",,À faire,notebooks/mois_08/jour_226_couts-transaction-rotation-portefeuille.ipynb
+227,Expert,8,33,Portefeuille & gestion des risques,VaR,"Historique, paramétrique, Monte Carlo",,À faire,notebooks/mois_08/jour_227_var.ipynb
+228,Expert,8,33,Portefeuille & gestion des risques,Expected shortfall,"ES/CVaR, cohérence",,À faire,notebooks/mois_08/jour_228_expected-shortfall.ipynb
+229,Expert,8,33,Portefeuille & gestion des risques,Backtesting de VaR,"Test de Kupiec, Christoffersen",,À faire,notebooks/mois_08/jour_229_backtesting-var.ipynb
+230,Expert,8,33,Portefeuille & gestion des risques,Stress tests,Scénarios historiques et hypothétiques,,À faire,notebooks/mois_08/jour_230_stress-tests.ipynb
+231,Expert,8,33,Portefeuille & gestion des risques,Théorie des valeurs extrêmes,"GPD, peaks over threshold",,À faire,notebooks/mois_08/jour_231_theorie-valeurs-extremes.ipynb
+232,Expert,8,34,Portefeuille & gestion des risques,Risque de liquidité,"Coût de liquidation, LVaR",,À faire,notebooks/mois_08/jour_232_risque-liquidite.ipynb
+233,Expert,8,34,Portefeuille & gestion des risques,Corrélation dynamique,"DCC-GARCH, corrélation conditionnelle",,À faire,notebooks/mois_08/jour_233_correlation-dynamique.ipynb
+234,Expert,8,34,Portefeuille & gestion des risques,Mesures de performance,"Sharpe, Sortino, Calmar, IR, omega",,À faire,notebooks/mois_08/jour_234_mesures-performance.ipynb
+235,Expert,8,34,Portefeuille & gestion des risques,Drawdowns,"Max drawdown, durée, underwater",,À faire,notebooks/mois_08/jour_235_drawdowns.ipynb
+236,Expert,8,34,Portefeuille & gestion des risques,Attribution de performance,"Brinson : allocation, sélection",,À faire,notebooks/mois_08/jour_236_attribution-performance.ipynb
+237,Expert,8,34,Portefeuille & gestion des risques,Risk budgeting,Budgets de risque par stratégie,,À faire,notebooks/mois_08/jour_237_risk-budgeting.ipynb
+238,Expert,8,34,Portefeuille & gestion des risques,Optimisation robuste,Incertitude sur les paramètres,,À faire,notebooks/mois_08/jour_238_optimisation-robuste.ipynb
+239,Expert,8,35,Portefeuille & gestion des risques,Levier et sizing,"Vol targeting, levier optimal",,À faire,notebooks/mois_08/jour_239_levier-sizing.ipynb
+240,Expert,8,35,Portefeuille & gestion des risques,Allocation entre classes d'actifs,"Actions, taux, alternatifs ; 60/40",,À faire,notebooks/mois_08/jour_240_allocation-entre-classes-actifs.ipynb
+241,Expert,8,35,Portefeuille & gestion des risques,Risque de modèle et réserves,"Model reserve, prudent valuation",,À faire,notebooks/mois_08/jour_241_risque-modele-reserves.ipynb
+242,Expert,8,35,Portefeuille & gestion des risques,"Crises de risque : LTCM, Archegos","Situations réelles (LTCM, Archegos)",,À faire,notebooks/mois_08/jour_242_crises-risque-ltcm-archegos.ipynb
+243,Expert,8,35,Portefeuille & gestion des risques,Risque d'un desk d'options,"Limites de greeks, VaR d'options, stress",,À faire,notebooks/mois_08/jour_243_risque-desk-options.ipynb
+244,Expert,9,35,Stratégies systématiques & backtesting,Backtester vectorisé,Signal → positions → P&L,,À faire,notebooks/mois_09/jour_244_backtester-vectorise.ipynb
+245,Expert,9,35,Stratégies systématiques & backtesting,Backtester événementiel,"Événements, ordres, exécution",,À faire,notebooks/mois_09/jour_245_backtester-evenementiel.ipynb
+246,Expert,9,36,Stratégies systématiques & backtesting,Momentum time-series,"Signal de tendance, vol scaling",,À faire,notebooks/mois_09/jour_246_momentum-time-series.ipynb
+247,Expert,9,36,Stratégies systématiques & backtesting,Momentum cross-sectional,"Classement, long/short",,À faire,notebooks/mois_09/jour_247_momentum-cross-sectional.ipynb
+248,Expert,9,36,Stratégies systématiques & backtesting,Mean reversion,"Z-score, bandes",,À faire,notebooks/mois_09/jour_248_mean-reversion.ipynb
+249,Expert,9,36,Stratégies systématiques & backtesting,Biais de backtest,"Look-ahead, survivorship, data snooping",,À faire,notebooks/mois_09/jour_249_biais-backtest.ipynb
+250,Expert,9,36,Stratégies systématiques & backtesting,Mesurer une stratégie,"Hit ratio, payoff ratio, turnover, capacité",,À faire,notebooks/mois_09/jour_250_mesurer-strategie.ipynb
+251,Expert,9,36,Stratégies systématiques & backtesting,Cointégration,"Engle-Granger, Johansen",,À faire,notebooks/mois_09/jour_251_cointegration.ipynb
+252,Expert,9,36,Stratégies systématiques & backtesting,Pairs trading,"Sélection de paires, seuils",,À faire,notebooks/mois_09/jour_252_pairs-trading.ipynb
+253,Expert,9,37,Stratégies systématiques & backtesting,Filtre de Kalman,Hedge ratio dynamique,,À faire,notebooks/mois_09/jour_253_filtre-kalman.ipynb
+254,Expert,9,37,Stratégies systématiques & backtesting,Ornstein-Uhlenbeck,"Demi-vie, seuils optimaux",,À faire,notebooks/mois_09/jour_254_ornstein-uhlenbeck.ipynb
+255,Expert,9,37,Stratégies systématiques & backtesting,Stat arb par ACP,"Résidus factoriels, s-score",,À faire,notebooks/mois_09/jour_255_stat-arb-par-acp.ipynb
+256,Expert,9,37,Stratégies systématiques & backtesting,Stratégies de carry,"FX carry, carry de taux",,À faire,notebooks/mois_09/jour_256_strategies-carry.ipynb
+257,Expert,9,37,Stratégies systématiques & backtesting,Arbitrage statistique sur ETF,"ETF vs panier, spreads sectoriels",,À faire,notebooks/mois_09/jour_257_arbitrage-statistique-sur-etf.ipynb
+258,Expert,9,37,Stratégies systématiques & backtesting,Coûts de transaction réalistes,"Spread, impact, capacité",,À faire,notebooks/mois_09/jour_258_couts-transaction-realistes.ipynb
+259,Expert,9,37,Stratégies systématiques & backtesting,Overfitting,"Deflated Sharpe, PBO",,À faire,notebooks/mois_09/jour_259_overfitting.ipynb
+260,Expert,9,38,Stratégies systématiques & backtesting,Walk-forward et validation,"Fenêtres glissantes, out-of-sample",,À faire,notebooks/mois_09/jour_260_walk-forward-validation.ipynb
+261,Expert,9,38,Stratégies systématiques & backtesting,Combiner des signaux,"Pondération, orthogonalisation",,À faire,notebooks/mois_09/jour_261_combiner-signaux.ipynb
+262,Expert,9,38,Stratégies systématiques & backtesting,Trend following multi-actifs,"Approche CTA, risk parity",,À faire,notebooks/mois_09/jour_262_trend-following-multi-actifs.ipynb
+263,Expert,9,38,Stratégies systématiques & backtesting,Saisonnalité et anomalies,Effets calendaires,,À faire,notebooks/mois_09/jour_263_saisonnalite-anomalies.ipynb
+264,Expert,9,38,Stratégies systématiques & backtesting,Volatility targeting,Exposition inversement proportionnelle à la vol,,À faire,notebooks/mois_09/jour_264_volatility-targeting.ipynb
+265,Expert,9,38,Stratégies systématiques & backtesting,Stratégies options systématiques,"Vente de puts, overwriting, collars",,À faire,notebooks/mois_09/jour_265_strategies-options-systematiques.ipynb
+266,Expert,9,38,Stratégies systématiques & backtesting,Event-driven,"Earnings, dividendes, rebalancement d'indices",,À faire,notebooks/mois_09/jour_266_event-driven.ipynb
+267,Expert,9,39,Stratégies systématiques & backtesting,Crypto,"Funding rates, basis, perpétuels",,À faire,notebooks/mois_09/jour_267_crypto.ipynb
+268,Expert,9,39,Stratégies systématiques & backtesting,Paper trading via API,"Connexion broker, ordres",,À faire,notebooks/mois_09/jour_268_paper-trading-via-api.ipynb
+269,Expert,9,39,Stratégies systématiques & backtesting,Monitoring et logging,"Alertes, métriques live",,À faire,notebooks/mois_09/jour_269_monitoring-logging.ipynb
+270,Expert,9,39,Stratégies systématiques & backtesting,Risk management d'une stratégie,"Stops, limites, kill switch",,À faire,notebooks/mois_09/jour_270_risk-management-strategie.ipynb
+271,Expert,9,39,Stratégies systématiques & backtesting,Corrélation entre stratégies,Diversification des signaux,,À faire,notebooks/mois_09/jour_271_correlation-entre-strategies.ipynb
+272,Expert,9,39,Stratégies systématiques & backtesting,Volatilité systématique multi-actifs,"Vente de vol diversifiée, sizing",,À faire,notebooks/mois_09/jour_272_volatilite-systematique-multi-actifs.ipynb
+273,Expert,9,39,Stratégies systématiques & backtesting,Allocation dynamique entre stratégies,"Regime switching, momentum de stratégies",,À faire,notebooks/mois_09/jour_273_allocation-dynamique-entre-strategies.ipynb
+274,Expert,10,40,Microstructure & market making,Données de carnet d'ordres,"Messages, niveaux, reconstruction",,À faire,notebooks/mois_10/jour_274_donnees-carnet-ordres.ipynb
+275,Expert,10,40,Microstructure & market making,Décomposition du spread,"Coûts de traitement, d'inventaire, adverse selection",,À faire,notebooks/mois_10/jour_275_decomposition-spread.ipynb
+276,Expert,10,40,Microstructure & market making,Modèle de Kyle,"Insider, market maker, λ de Kyle",,À faire,notebooks/mois_10/jour_276_modele-kyle.ipynb
+277,Expert,10,40,Microstructure & market making,Glosten-Milgrom,"Information asymétrique, bid/ask",,À faire,notebooks/mois_10/jour_277_glosten-milgrom.ipynb
+278,Expert,10,40,Microstructure & market making,Order flow imbalance,"OFI, pouvoir prédictif",,À faire,notebooks/mois_10/jour_278_order-flow-imbalance.ipynb
+279,Expert,10,40,Microstructure & market making,Impact de marché,"Loi en racine carrée, impact transitoire",,À faire,notebooks/mois_10/jour_279_impact-marche.ipynb
+280,Expert,10,40,Microstructure & market making,Matching engine et priorités,"Prix-temps, pro-rata, ordres cachés",,À faire,notebooks/mois_10/jour_280_matching-engine-priorites.ipynb
+281,Expert,10,41,Microstructure & market making,Processus de Hawkes,Auto-excitation des ordres,,À faire,notebooks/mois_10/jour_281_processus-hawkes.ipynb
+282,Expert,10,41,Microstructure & market making,Avellaneda-Stoikov,"Prix de réservation, spread optimal",,À faire,notebooks/mois_10/jour_282_avellaneda-stoikov.ipynb
+283,Expert,10,41,Microstructure & market making,Inventaire et skew des quotes,Gestion de l'inventaire,,À faire,notebooks/mois_10/jour_283_inventaire-skew-quotes.ipynb
+284,Expert,10,41,Microstructure & market making,Market making d'ETF,"Arbitrage NAV, couverture panier",,À faire,notebooks/mois_10/jour_284_market-making-etf.ipynb
+285,Expert,10,41,Microstructure & market making,Market making d'options,"Surface de cotation, gestion des greeks",,À faire,notebooks/mois_10/jour_285_market-making-options.ipynb
+286,Expert,10,41,Microstructure & market making,Latence et HFT,"Courses de latence, colocation",,À faire,notebooks/mois_10/jour_286_latence-hft.ipynb
+287,Expert,10,41,Microstructure & market making,Quoting multi-niveaux,"Profondeur de cotation, taille des quotes",,À faire,notebooks/mois_10/jour_287_quoting-multi-niveaux.ipynb
+288,Expert,10,42,Microstructure & market making,Exécution optimale Almgren-Chriss,Trade-off impact/risque,,À faire,notebooks/mois_10/jour_288_execution-optimale-almgren-chriss.ipynb
+289,Expert,10,42,Microstructure & market making,"TWAP, VWAP, POV",Algorithmes d'exécution,,À faire,notebooks/mois_10/jour_289_twap-vwap-pov.ipynb
+290,Expert,10,42,Microstructure & market making,Transaction cost analysis,Implementation shortfall,,À faire,notebooks/mois_10/jour_290_transaction-cost-analysis.ipynb
+291,Expert,10,42,Microstructure & market making,Smart order routing,"Venues, fragmentation",,À faire,notebooks/mois_10/jour_291_smart-order-routing.ipynb
+292,Expert,10,42,Microstructure & market making,Adverse selection,"Markouts, toxicité du flux",,À faire,notebooks/mois_10/jour_292_adverse-selection.ipynb
+293,Expert,10,42,Microstructure & market making,Market making d'options binaires,"Pricing, quotes, corrélations",,À faire,notebooks/mois_10/jour_293_market-making-options-binaires.ipynb
+294,Expert,10,42,Microstructure & market making,P&L d'un market maker,"Spread capturé, adverse selection, inventaire",,À faire,notebooks/mois_10/jour_294_p-market-maker.ipynb
+295,Expert,10,43,Microstructure & market making,Jeux de market making,"Estimation, largeur de quote",,À faire,notebooks/mois_10/jour_295_jeux-market-making.ipynb
+296,Expert,10,43,Microstructure & market making,Modèles multi-agents,Agent-based market,,À faire,notebooks/mois_10/jour_296_modeles-multi-agents.ipynb
+297,Expert,10,43,Microstructure & market making,RL pour le market making,"États, actions, récompense",,À faire,notebooks/mois_10/jour_297_rl-market-making.ipynb
+298,Expert,10,43,Microstructure & market making,Relations lead-lag,"Corrélations décalées, futures vs cash",,À faire,notebooks/mois_10/jour_298_relations-lead-lag.ipynb
+299,Expert,10,43,Microstructure & market making,Fragmentation et réglementation,"MiFID II, best execution",,À faire,notebooks/mois_10/jour_299_fragmentation-reglementation.ipynb
+300,Expert,10,43,Microstructure & market making,Microstructure des produits de bourse,"Quote presence, spreads, part de marché",,À faire,notebooks/mois_10/jour_300_microstructure-produits-bourse.ipynb
+301,Expert,10,43,Microstructure & market making,Microstructure des cryptos,"Exchanges, funding, liquidité",,À faire,notebooks/mois_10/jour_301_microstructure-cryptos.ipynb
+302,Expert,10,44,Microstructure & market making,Market making sur futures et calendar spreads,"Spreads calendaires, implied orders",,À faire,notebooks/mois_10/jour_302_market-making-sur-futures-calendar.ipynb
+303,Expert,10,44,Microstructure & market making,Crises de liquidité : flash crash 2010,"Flash crash 2010, épisodes de liquidité",,À faire,notebooks/mois_10/jour_303_crises-liquidite-flash-crash-2010.ipynb
+304,Expert,10,44,Microstructure & market making,Microstructure des marchés d'options,"Payment for order flow, pin, flux retail",,À faire,notebooks/mois_10/jour_304_microstructure-marches-options.ipynb
+305,Quant trader,11,44,Machine learning pour le trading,Pipeline ML pour la finance,"Spécificités : non-stationnarité, faible signal",,À faire,notebooks/mois_11/jour_305_pipeline-ml-finance.ipynb
+306,Quant trader,11,44,Machine learning pour le trading,Feature engineering,"Features techniques, fractional differencing",,À faire,notebooks/mois_11/jour_306_feature-engineering.ipynb
+307,Quant trader,11,44,Machine learning pour le trading,Labeling triple barrière,"Take-profit, stop, horizon",,À faire,notebooks/mois_11/jour_307_labeling-triple-barriere.ipynb
+308,Quant trader,11,44,Machine learning pour le trading,Validation croisée purgée,"Purging, embargo",,À faire,notebooks/mois_11/jour_308_validation-croisee-purgee.ipynb
+309,Quant trader,11,45,Machine learning pour le trading,Régression régularisée,"Ridge, Lasso, Elastic Net",,À faire,notebooks/mois_11/jour_309_regression-regularisee.ipynb
+310,Quant trader,11,45,Machine learning pour le trading,Arbres et random forests,"Bagging, profondeur",,À faire,notebooks/mois_11/jour_310_arbres-random-forests.ipynb
+311,Quant trader,11,45,Machine learning pour le trading,Métriques de classification en finance,"Précision, rappel, AUC, P&L",,À faire,notebooks/mois_11/jour_311_metriques-classification-finance.ipynb
+312,Quant trader,11,45,Machine learning pour le trading,Gradient boosting,"XGBoost/LightGBM, hyperparamètres",,À faire,notebooks/mois_11/jour_312_gradient-boosting.ipynb
+313,Quant trader,11,45,Machine learning pour le trading,Importance des features et SHAP,"MDI, MDA, SHAP",,À faire,notebooks/mois_11/jour_313_importance-features-shap.ipynb
+314,Quant trader,11,45,Machine learning pour le trading,Meta-labeling,Filtrer un signal primaire,,À faire,notebooks/mois_11/jour_314_meta-labeling.ipynb
+315,Quant trader,11,45,Machine learning pour le trading,Clustering de régimes,"K-means, GMM",,À faire,notebooks/mois_11/jour_315_clustering-regimes.ipynb
+316,Quant trader,11,46,Machine learning pour le trading,Hidden Markov Models,"États cachés, Viterbi",,À faire,notebooks/mois_11/jour_316_hidden-markov-models.ipynb
+317,Quant trader,11,46,Machine learning pour le trading,Réseaux de neurones,"MLP, backprop, PyTorch",,À faire,notebooks/mois_11/jour_317_reseaux-neurones.ipynb
+318,Quant trader,11,46,Machine learning pour le trading,Détection de ruptures,"CUSUM, change point detection",,À faire,notebooks/mois_11/jour_318_detection-ruptures.ipynb
+319,Quant trader,11,46,Machine learning pour le trading,LSTM et séries temporelles,"Mémoire, séquences",,À faire,notebooks/mois_11/jour_319_lstm-series-temporelles.ipynb
+320,Quant trader,11,46,Machine learning pour le trading,Transformers pour séries temporelles,Attention,,À faire,notebooks/mois_11/jour_320_transformers-series-temporelles.ipynb
+321,Quant trader,11,46,Machine learning pour le trading,NLP et sentiment,"Embeddings, sentiment de news",,À faire,notebooks/mois_11/jour_321_nlp-sentiment.ipynb
+322,Quant trader,11,46,Machine learning pour le trading,LLM pour la recherche quant,"Extraction d'information, agents",,À faire,notebooks/mois_11/jour_322_llm-recherche-quant.ipynb
+323,Quant trader,11,47,Machine learning pour le trading,Données alternatives,"Sources, biais, coûts",,À faire,notebooks/mois_11/jour_323_donnees-alternatives.ipynb
+324,Quant trader,11,47,Machine learning pour le trading,Deep hedging,Hedging appris par réseau,,À faire,notebooks/mois_11/jour_324_deep-hedging.ipynb
+325,Quant trader,11,47,Machine learning pour le trading,Embeddings et représentations,"Word embeddings, similarité",,À faire,notebooks/mois_11/jour_325_embeddings-representations.ipynb
+326,Quant trader,11,47,Machine learning pour le trading,Reinforcement learning : bases,"MDP, Q-learning",,À faire,notebooks/mois_11/jour_326_reinforcement-learning-bases.ipynb
+327,Quant trader,11,47,Machine learning pour le trading,RL pour le trading,Environnement de trading,,À faire,notebooks/mois_11/jour_327_rl-trading.ipynb
+328,Quant trader,11,47,Machine learning pour le trading,Méthodes bayésiennes,"Prior, posterior, PyMC",,À faire,notebooks/mois_11/jour_328_methodes-bayesiennes.ipynb
+329,Quant trader,11,47,Machine learning pour le trading,Processus gaussiens,"Noyaux, incertitude",,À faire,notebooks/mois_11/jour_329_processus-gaussiens.ipynb
+330,Quant trader,11,48,Machine learning pour le trading,ML pour la calibration,Réseau qui apprend la calibration,,À faire,notebooks/mois_11/jour_330_ml-calibration.ipynb
+331,Quant trader,11,48,Machine learning pour le trading,ML pour la surface de vol,Interpolation par réseau,,À faire,notebooks/mois_11/jour_331_ml-surface-vol.ipynb
+332,Quant trader,11,48,Machine learning pour le trading,Interprétabilité des modèles,"PDP, ICE, limites",,À faire,notebooks/mois_11/jour_332_interpretabilite-modeles.ipynb
+333,Quant trader,11,48,Machine learning pour le trading,Pièges du ML en finance,"Fuites, overfitting, régimes",,À faire,notebooks/mois_11/jour_333_pieges-ml-finance.ipynb
+334,Quant trader,11,48,Machine learning pour le trading,ML pour l'exécution optimale,RL appliqué à l'exécution,,À faire,notebooks/mois_11/jour_334_ml-execution-optimale.ipynb
+335,Quant trader,12,48,Quant trading avancé,Arbitrage de volatilité,"Vol implicite vs prévision, sizing, hedging",,À faire,notebooks/mois_12/jour_335_arbitrage-volatilite.ipynb
+336,Quant trader,12,48,Quant trading avancé,Sizing d'une stratégie de vol,"Vega notional, limites, Kelly appliqué",,À faire,notebooks/mois_12/jour_336_sizing-strategie-vol.ipynb
+337,Quant trader,12,49,Quant trading avancé,Dispersion trading avancé,"Vol d'indice vs constituants, sélection, hedging",,À faire,notebooks/mois_12/jour_337_dispersion-trading-avance.ipynb
+338,Quant trader,12,49,Quant trading avancé,Swaps de corrélation,"Réplication, pricing, risque",,À faire,notebooks/mois_12/jour_338_swaps-correlation.ipynb
+339,Quant trader,12,49,Quant trading avancé,Trading de skew et de convexité,"Risk reversals, butterflies, skew forward",,À faire,notebooks/mois_12/jour_339_trading-skew-convexite.ipynb
+340,Quant trader,12,49,Quant trading avancé,Trading de la term structure de vol,"Calendar spreads, vol forward",,À faire,notebooks/mois_12/jour_340_trading-term-structure-vol.ipynb
+341,Quant trader,12,49,Quant trading avancé,Volatilité autour des earnings,"Saut implicite, straddles d'earnings",,À faire,notebooks/mois_12/jour_341_volatilite-autour-earnings.ipynb
+342,Quant trader,12,49,Quant trading avancé,Options sur ETF à levier,"Rebalancement quotidien, decay, vol",,À faire,notebooks/mois_12/jour_342_options-sur-etf-levier.ipynb
+343,Quant trader,12,49,Quant trading avancé,Vol de vol et options sur variance,Options sur variance réalisée,,À faire,notebooks/mois_12/jour_343_vol-vol-options-sur-variance.ipynb
+344,Quant trader,12,50,Quant trading avancé,Arbitrage d'indice,"Fair value du future, panier",,À faire,notebooks/mois_12/jour_344_arbitrage-indice.ipynb
+345,Quant trader,12,50,Quant trading avancé,Arbitrage de dividendes,"Futures sur dividendes, risque de dividendes",,À faire,notebooks/mois_12/jour_345_arbitrage-dividendes.ipynb
+346,Quant trader,12,50,Quant trading avancé,Basis trading actions,"Repo implicite, futures vs cash",,À faire,notebooks/mois_12/jour_346_basis-trading-actions.ipynb
+347,Quant trader,12,50,Quant trading avancé,Delta one : total return swaps,"TRS, financement, synthétique",,À faire,notebooks/mois_12/jour_347_delta-one-total-return-swaps.ipynb
+348,Quant trader,12,50,Quant trading avancé,Arbitrage d'ETF avancé,"Panier de création, couverture, coûts",,À faire,notebooks/mois_12/jour_348_arbitrage-etf-avance.ipynb
+349,Quant trader,12,50,Quant trading avancé,Convertible arbitrage,"Long convertible, short action, greeks",,À faire,notebooks/mois_12/jour_349_convertible-arbitrage.ipynb
+350,Quant trader,12,50,Quant trading avancé,Financement et repo actions,"Prêt-emprunt de titres, coût de portage",,À faire,notebooks/mois_12/jour_350_financement-repo-actions.ipynb
+351,Quant trader,12,51,Quant trading avancé,Relations cross-asset,"Taux, actions, vol, FX : corrélations de régime",,À faire,notebooks/mois_12/jour_351_relations-cross-asset.ipynb
+352,Quant trader,12,51,Quant trading avancé,Options FX : stratégies et market making,"Smile en delta, RR/BF, barrières FX",,À faire,notebooks/mois_12/jour_352_options-fx-strategies-market-making.ipynb
+353,Quant trader,12,51,Quant trading avancé,Options sur matières premières,"Saisonnalité, options sur futures, spreads",,À faire,notebooks/mois_12/jour_353_options-sur-matieres-premieres.ipynb
+354,Quant trader,12,51,Quant trading avancé,Options crypto,"Smile, vol, funding, plateformes",,À faire,notebooks/mois_12/jour_354_options-crypto.ipynb
+355,Quant trader,12,51,Quant trading avancé,Tail hedging et stratégies convexes,"Coût de portage, efficacité",,À faire,notebooks/mois_12/jour_355_tail-hedging-strategies-convexes.ipynb
+356,Quant trader,12,51,Quant trading avancé,Primes de risque alternatives,"Carry, value, momentum, vol cross-asset",,À faire,notebooks/mois_12/jour_356_primes-risque-alternatives.ipynb
+357,Quant trader,12,51,Quant trading avancé,Corrélation cross-asset en trading,"Hedges macro, couvertures croisées",,À faire,notebooks/mois_12/jour_357_correlation-cross-asset-trading.ipynb
+358,Quant trader,12,52,Quant trading avancé,"Gérer un book en stress : 2008, 2020, 2022","Liquidité, gap risk, corrélations",,À faire,notebooks/mois_12/jour_358_gerer-book-stress-2008-2020.ipynb
+359,Quant trader,12,52,Quant trading avancé,Market making d'options avancé,"Surfaces de cotation, inventaire de greeks, adverse selection",,À faire,notebooks/mois_12/jour_359_market-making-options-avance.ipynb
+360,Quant trader,12,52,Quant trading avancé,Flux et positionnement des dealers,"Gamma exposure (GEX), pinning",,À faire,notebooks/mois_12/jour_360_flux-positionnement-dealers.ipynb
+361,Quant trader,12,52,Quant trading avancé,Allocation du capital entre stratégies,"Budgets de risque, performance ajustée",,À faire,notebooks/mois_12/jour_361_allocation-capital-entre-strategies.ipynb
+362,Quant trader,12,52,Quant trading avancé,Infrastructure d'un desk quant,"Données, latence, monitoring, contrôle des risques",,À faire,notebooks/mois_12/jour_362_infrastructure-desk-quant.ipynb
+363,Quant trader,12,52,Quant trading avancé,Le métier de quant trader de A à Z,"Synthèse : pricing, risque, stratégies, exécution",,À faire,notebooks/mois_12/jour_363_metier-quant-trader-z.ipynb
+364,Quant trader,12,52,Quant trading avancé,Construire et défendre une idée de trade,"Thèse, pricing, risque, sortie",,À faire,notebooks/mois_12/jour_364_construire-defendre-idee-trade.ipynb
+365,Quant trader,12,53,Quant trading avancé,Notebook 365 : carte de tous les concepts,"Liens entre les 365 sujets, suite du parcours",,À faire,notebooks/mois_12/jour_365_notebook-365-carte-tous-concepts.ipynb

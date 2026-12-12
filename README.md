@@ -1,19 +1,56 @@
-# Python_Finance — Apprendre la finance de marché avec Python, un notebook par jour
+# 365 notebooks : de zéro à quant trader
 
-Projet personnel d'un stagiaire en salle de marché **equity derivatives**.
+Un notebook Jupyter par jour pendant 365 jours. Chaque notebook est **un cours complet sur une seule notion** de finance de marché et de finance quantitative, du niveau débutant jusqu'au niveau quant trader : intuition, théorie et dérivations pas à pas, implémentation Python vérifiée, visualisations, application sur données réelles, puis **questions d'entretien quant trading avec leurs réponses détaillées**.
 
-**Le but :** apprendre la **finance de marché**, du niveau débutant au niveau expert, en utilisant Python. Chaque jour traite **une notion de finance** dans un notebook complet, en français. Python et ses librairies (NumPy, pandas, SciPy, statsmodels, scikit-learn…) s'apprennent **au fil des notions**, au moment où le problème financier en a besoin.
+Tout est rédigé en français ; les termes techniques usuels (delta, smile, market making…) restent en anglais.
 
-Chaque notebook contient :
 
-- la notion expliquée **à partir de zéro**, avec **tous les termes de marché définis** ;
-- les **maths détaillées** pas à pas (définitions, dérivations, exemples chiffrés) ;
-- l'**outil Python du jour** expliqué, et du code **commenté ligne par ligne** ;
-- des **graphiques** sur des données réelles ;
-- un **backtest** quand la notion s'y prête ;
-- une lecture « desk » (comment c'est utilisé en salle de marché) et une **conclusion**.
+## Avancement
 
-## Installation
+`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **0 / 365** jours (0.0%)
+
+## Les cinq niveaux
+
+| Niveau | Jours | Contenu |
+|---|---|---|
+| Bases | 1–59 | Marchés, instruments, rendements, probabilités, statistiques, séries temporelles |
+| Intermédiaire | 60–120 | Taux et fixed income, calcul stochastique, Black-Scholes, méthodes numériques |
+| Avancé | 121–212 | Greeks et hedging, volatilité (SVI, Dupire, Heston, SABR), exotiques et produits structurés |
+| Expert | 213–304 | Portefeuille et risque, stratégies systématiques et backtesting, microstructure et market making |
+| Quant trader | 305–365 | Machine learning pour le trading, quant trading avancé (vol arb, dispersion, delta one, cross-asset) |
+
+Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_quant_trader.csv).
+
+## Notebooks publiés
+
+| Jour | Notion | Niveau | Contenu |
+|---|---|---|---|
+
+
+## Structure de chaque notebook
+
+1. En-tête, objectifs et prérequis
+2. Intuition, avec un exemple concret de marché
+3. Théorie et maths : définitions, dérivations pas à pas, hypothèses et limites
+4. Implémentation Python commentée et vérifiée
+5. Visualisations (Matplotlib pour les figures statiques, Plotly pour l'interactif)
+6. Application sur données réelles
+7. À retenir
+8. Questions d'entretien quant trading, avec réponses détaillées
+9. Pour aller plus loin
+
+## Organisation du dépôt
+
+```
+├── plan_365_quant_trader.csv   # le plan, une ligne par jour
+├── src/quantlib/               # fonctions réutilisées d'un jour à l'autre
+│   ├── style.py                # thème graphique commun
+│   └── data.py                 # téléchargement de prix (yfinance) avec cache
+├── notebooks/mois_XX/          # les notebooks, un dossier par mois
+└── data/                       # cache local des données (non versionné)
+```
+
+## Lancer les notebooks
 
 ```bash
 git clone https://github.com/julienruiz75/Python_Finance.git
@@ -22,25 +59,4 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-## Programme (365 jours)
-
-Le programme complet, jour par jour, est dans **[PLAN.md](PLAN.md)** : une notion de finance par jour pendant un an, en 4 niveaux et 20 blocs.
-
-| Niveau | Jours | Contenu |
-|---|---|---|
-| 🟢 Débutant | 1–67 | les marchés, les statistiques, les taux, le change et les futures |
-| 🔵 Intermédiaire | 68–132 | les options, le backtest et la gestion de portefeuille |
-| 🟠 Avancé | 133–226 | les greeks, la volatilité, le risque, les dérivés de taux, de change et de matières premières |
-| 🔴 Expert | 227–365 | méthodes numériques, modèles de volatilité, exotiques, produits structurés, microstructure, quant, machine learning et projet final |
-
-## Notebooks publiés
-
-- [x] **Jour 1** — [Les marchés financiers et leurs classes d'actifs](001_marches_financiers_classes_actifs.ipynb) : à quoi servent les marchés, qui y intervient, 8 classes d'actifs (action, indice, change, crypto, or, pétrole, taux, VIX), rendement, volatilité, drawdown · *premiers outils : yfinance, pandas, NumPy, Matplotlib*
-- [x] **Jour 2** — [Ordres, positions et P&L](002_ordres_positions_pnl.ipynb) : ordre, notionnel, frais, prix de revient, P&L réalisé et latent, poids d'un portefeuille · *les bases de Python : types, listes, dictionnaires, boucles, fonctions, erreurs, classes*
-- [x] **Jour 3** — [Risque et diversification d'un portefeuille](003_risque_diversification_portefeuille.ipynb) : covariance, corrélation, matrice de covariance, risque d'un portefeuille, limite de la diversification · *NumPy : tableaux, vectorisation, broadcasting, produit matriciel*
-- [x] **Jour 4** — [Comment fonctionne un marché](004_carnet_ordres_liquidite.ipynb) : carnet d'ordres, bid/ask, spread, ordres au marché et à cours limité, teneurs de marché, liquidité · *classes, files de priorité, simulation d'un carnet d'ordres*
-- [x] **Jour 5** — [Les actions](005_actions_dividendes_splits_valorisation.ipynb) : capitalisation, dividendes, splits, prix ajusté, rendement total, valorisation (PER) · *pandas I : OHLCV, index de dates, nettoyage*
-- [x] **Jour 6** — [Les indices et les ETF](006_indices_etf_ponderation.ipynb) : pondération par capitalisation, par prix ou équipondérée, rebalancement, tracking error · *pandas II : `groupby`, `merge`, `resample`*
-- [x] **Jour 7** — [Rendement et risque d'un actif](007_distribution_rendements_queues_epaisses.ipynb) : distributions, moments, queues épaisses, Jarque-Bera, QQ-plot · *`scipy.stats`, Seaborn*
-
-Prochain notebook : voir le premier jour non coché de [PLAN.md](PLAN.md).
+Les graphiques Plotly sont interactifs dans Jupyter et VS Code ; GitHub affiche à la place une image fixe.

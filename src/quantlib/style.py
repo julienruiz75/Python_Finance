@@ -1,0 +1,135 @@
+"""Thème graphique commun aux 365 notebooks.
+
+Un seul appel en tête de notebook :
+
+    from quantlib.style import apply_style
+    apply_style()
+
+configure Matplotlib et Plotly avec le même thème sombre, la même palette
+et les mêmes polices, pour que tous les graphiques du projet se ressemblent.
+"""
+
+from __future__ import annotations
+
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+import plotly.graph_objects as go
+import plotly.io as pio
+
+# --- Couleurs de fond et de texte -------------------------------------------
+FOND = "#0D1117"        # fond de la figure
+PANNEAU = "#131A24"     # fond de la zone de tracé
+GRILLE = "#253041"      # lignes de grille discrètes
+TEXTE = "#E6EDF3"       # texte principal
+TEXTE_SECONDAIRE = "#8B98A9"
+
+# --- Palette fixe (6 couleurs), dans l'ordre d'utilisation -------------------
+PALETTE = {
+    "cyan": "#4CC9F0",
+    "corail": "#F7577A",
+    "ambre": "#FFB703",
+    "vert": "#2EC4B6",
+    "violet": "#9D7BFF",
+    "orange": "#FB8500",
+}
+COULEURS = list(PALETTE.values())
+
+# Couleurs sémantiques utiles en finance
+HAUSSE = PALETTE["vert"]
+BAISSE = PALETTE["corail"]
+
+
+def _style_matplotlib() -> None:
+    """Applique le thème sombre à Matplotlib."""
+    mpl.rcParams.update({
+        "figure.facecolor": FOND,
+        "figure.edgecolor": FOND,
+        "figure.figsize": (11, 5.5),
+        "figure.dpi": 110,
+        "savefig.facecolor": FOND,
+        "savefig.bbox": "tight",
+        "axes.facecolor": PANNEAU,
+        "axes.edgecolor": GRILLE,
+        "axes.labelcolor": TEXTE,
+        "axes.titlecolor": TEXTE,
+        "axes.titlesize": 14,
+        "axes.titleweight": "bold",
+        "axes.titlelocation": "left",
+        "axes.titlepad": 12,
+        "axes.labelsize": 11,
+        "axes.grid": True,
+        "axes.axisbelow": True,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+        "axes.prop_cycle": mpl.cycler(color=COULEURS),
+        "grid.color": GRILLE,
+        "grid.linewidth": 0.6,
+        "grid.alpha": 0.8,
+        "xtick.color": TEXTE_SECONDAIRE,
+        "ytick.color": TEXTE_SECONDAIRE,
+        "xtick.labelsize": 10,
+        "ytick.labelsize": 10,
+        "text.color": TEXTE,
+        "font.family": "DejaVu Sans",
+        "font.size": 11,
+        "legend.frameon": True,
+        "legend.facecolor": FOND,
+        "legend.edgecolor": GRILLE,
+        "legend.labelcolor": TEXTE,
+        "legend.fontsize": 10,
+        "lines.linewidth": 2.0,
+        "patch.edgecolor": FOND,
+        "image.cmap": "viridis",
+        "axes.formatter.use_locale": False,
+    })
+
+
+def _style_plotly(largeur_png: int = 1000, hauteur_png: int = 560) -> None:
+    """Crée le template Plotly « quant » et le rend par défaut.
+
+    Le rendu combine la sortie interactive (Jupyter, VS Code) et une image PNG
+    de secours, affichée par GitHub qui n'exécute pas le JavaScript.
+    """
+    axe = dict(
+        gridcolor=GRILLE, zerolinecolor=GRILLE, linecolor=GRILLE,
+        tickcolor=GRILLE, title_font=dict(color=TEXTE, size=13),
+        tickfont=dict(color=TEXTE_SECONDAIRE, size=11),
+    )
+    template = go.layout.Template(
+        layout=go.Layout(
+            paper_bgcolor=FOND,
+            plot_bgcolor=PANNEAU,
+            font=dict(family="DejaVu Sans, Arial, sans-serif", color=TEXTE, size=13),
+            title=dict(font=dict(size=18, color=TEXTE), x=0.02, xanchor="left"),
+            colorway=COULEURS,
+            xaxis=axe,
+            yaxis=axe,
+            legend=dict(bgcolor="rgba(0,0,0,0)", bordercolor=GRILLE,
+                        font=dict(color=TEXTE)),
+            hoverlabel=dict(bgcolor=PANNEAU, font=dict(color=TEXTE)),
+            margin=dict(l=70, r=30, t=80, b=60),
+            scene=dict(
+                xaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
+                yaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
+                zaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
+            ),
+        )
+    )
+    pio.templates["quant"] = template
+    pio.templates.default = "quant"
+    pio.renderers.default = "plotly_mimetype+png"
+    pio.renderers["png"].width = largeur_png
+    pio.renderers["png"].height = hauteur_png
+    pio.renderers["png"].scale = 1.4
+
+
+def apply_style() -> None:
+    """Applique le thème du projet à Matplotlib et à Plotly."""
+    _style_matplotlib()
+    _style_plotly()
+
+
+def note(ax: plt.Axes, texte: str, x: float = 0.01, y: float = -0.16) -> None:
+    """Ajoute une petite note de source sous un graphique Matplotlib."""
+    ax.text(x, y, texte, transform=ax.transAxes, fontsize=9,
+            color=TEXTE_SECONDAIRE, ha="left", va="top")
