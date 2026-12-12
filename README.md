@@ -7,7 +7,7 @@ Tout est rédigé en français ; les termes techniques usuels (delta, smile, mar
 
 ## Avancement
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **2 / 365** jours (0.5%)
+`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **3 / 365** jours (0.8%)
 
 ## Les cinq niveaux
 
@@ -27,6 +27,7 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 |---|---|---|---|
 | 001 | [Les outils du quant : Python, Jupyter, Git](notebooks/mois_01/jour_001_outils-quant-python-jupyter-git.ipynb) | Bases | Environnement, notebooks, versionnage, style graphique |
 | 002 | [Qu'est-ce qu'un marché financier ?](notebooks/mois_01/jour_002_marche-financier.ipynb) | Bases | Buy-side / sell-side, primaire / secondaire, OTC vs bourse, rôle d'un trader |
+| 003 | [Les classes d'actifs](notebooks/mois_01/jour_003_classes-actifs.ipynb) | Bases | Actions, taux, FX, matières premières, crédit, crypto ; tailles de marché |
 
 ## Structure de chaque notebook
 

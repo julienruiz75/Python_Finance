@@ -102,6 +102,7 @@ def _style_plotly(largeur_png: int = 1000, hauteur_png: int = 560) -> None:
             font=dict(family="DejaVu Sans, Arial, sans-serif", color=TEXTE, size=13),
             title=dict(font=dict(size=18, color=TEXTE), x=0.02, xanchor="left"),
             colorway=COULEURS,
+            separators=", ",   # convention française : virgule décimale, espace pour les milliers
             xaxis=axe,
             yaxis=axe,
             legend=dict(bgcolor="rgba(0,0,0,0)", bordercolor=GRILLE,
