@@ -5,12 +5,12 @@ Auteur : stagiaire en salle de marché **equity derivatives**.
 
 **But du projet :** apprendre la **finance de marché**, du niveau débutant au niveau expert, **en utilisant Python**. Chaque jour est une **notion de finance** (de plus en plus avancée). Python et ses librairies s'apprennent **en traitant la notion**, au moment où le problème financier en a besoin. Ce n'est pas un cours de Python illustré par des exemples financiers.
 
-Le programme complet est dans `README.md` (section « Programme ») : c'est la source de vérité pour savoir quel sujet traiter chaque jour. Chaque ligne donne la notion de finance, puis (en italique) l'outil Python du jour.
+Le programme complet (365 jours) est dans `PLAN.md` : c'est la source de vérité pour savoir quel sujet traiter chaque jour. Le `README.md` en donne le résumé et la liste des notebooks publiés. Chaque ligne donne la notion de finance, puis (en italique) l'outil Python du jour.
 
 ## Commande quotidienne
 
 « Jour X : fais le notebook du jour, exécute-le, et push. »
-→ Prendre le sujet du jour X dans le programme du README, produire le notebook, l'exécuter, vérifier le rendu, mettre à jour le README (cocher le jour et mettre le lien), commit et push.
+→ Prendre le sujet du jour X dans `PLAN.md`, produire le notebook, l'exécuter, vérifier le rendu, cocher le jour dans `PLAN.md` avec le lien vers le notebook, l'ajouter à la liste « Notebooks publiés » du README, commit et push.
 
 ## Niveau d'explication
 
@@ -52,7 +52,7 @@ Le programme complet est dans `README.md` (section « Programme ») : c'est la s
 
 - **Règle n°1 : ne jamais mentionner Claude ni une IA**, ni dans les commits (pas de ligne `Co-Authored-By`), ni dans les PR, ni dans le README, ni dans les notebooks.
 - Branche `main`, remote `origin`.
-- Plusieurs commits par jour, poussés au fur et à mesure (environ toutes les 2 cellules du notebook) : la notebook est construite progressivement, chaque commit ajoute un bloc de cellules exécutées, message en français : `Jour X : <bloc ajouté>` (par exemple `Jour 6 : vocabulaire du jour`). Le dernier commit coche le jour dans le README.
+- Plusieurs commits par jour, poussés au fur et à mesure (environ toutes les 2 cellules du notebook) : la notebook est construite progressivement, chaque commit ajoute un bloc de cellules exécutées, message en français : `Jour X : <bloc ajouté>` (par exemple `Jour 6 : vocabulaire du jour`). Le dernier commit coche le jour dans `PLAN.md` et l'ajoute au README.
 - Ne pas committer `.cache/`, les checkpoints ni les données téléchargées.
 - Push sur `origin main` après vérification.
 
