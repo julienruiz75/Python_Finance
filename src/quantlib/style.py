@@ -130,6 +130,28 @@ def apply_style() -> None:
     _style_plotly()
 
 
+def chandeliers(ax: plt.Axes, ohlc, largeur: float = 0.7, x=None) -> None:
+    """Trace des chandeliers japonais avec Matplotlib.
+
+    Parameters
+    ----------
+    ax : axes Matplotlib.
+    ohlc : DataFrame avec les colonnes Open, High, Low, Close.
+    largeur : largeur du corps, en fraction de l'écart entre deux barres.
+    x : positions horizontales ; par défaut 0, 1, 2... (une barre par ligne,
+        ce qui supprime visuellement les week-ends et jours fériés).
+    """
+    import numpy as np
+
+    x = np.arange(len(ohlc)) if x is None else np.asarray(x)
+    o, h, l, c = (ohlc[k].to_numpy() for k in ("Open", "High", "Low", "Close"))
+    couleurs = np.where(c >= o, HAUSSE, BAISSE)
+    ax.vlines(x, l, h, colors=couleurs, linewidth=1.0, zorder=2)
+    bas = np.minimum(o, c)
+    hauteur = np.maximum(np.abs(c - o), (h - l).max() * 1e-3)   # corps visible même si O = C
+    ax.bar(x, hauteur, largeur, bottom=bas, color=couleurs, edgecolor=couleurs, linewidth=0.6, zorder=3)
+
+
 def note(ax: plt.Axes, texte: str, x: float = 0.01, y: float = -0.16) -> None:
     """Ajoute une petite note de source sous un graphique Matplotlib."""
     ax.text(x, y, texte, transform=ax.transAxes, fontsize=9,
