@@ -76,6 +76,44 @@ def prix_cloture(
     return df["Close"].dropna(how="all")
 
 
+def evenements_societe(ticker: str) -> tuple[pd.Series, pd.Series]:
+    """Dividendes et divisions d'actions (splits) d'un titre, avec cache.
+
+    Returns
+    -------
+    (dividendes, splits) : deux Series indexées par la date de détachement.
+        ``dividendes`` : montant par action, dans l'unité de cotation de l'époque
+        exprimée en actions d'aujourd'hui (convention Yahoo : montants ajustés des splits).
+        ``splits`` : facteur k d'un split « k pour 1 » (0,5 pour un regroupement 1 pour 2).
+    """
+    chemin = _chemin_cache(f"evenements_{ticker.replace('^', 'idx')}")
+    if chemin.exists():
+        return pd.read_pickle(chemin)
+
+    import yfinance as yf
+
+    titre = yf.Ticker(ticker)
+    dividendes, splits = titre.dividends.copy(), titre.splits.copy()
+    for serie in (dividendes, splits):
+        serie.index = pd.to_datetime(serie.index).tz_localize(None).normalize()
+    resultat = (dividendes.rename("dividende"), splits.rename("split"))
+    pd.to_pickle(resultat, chemin)
+    return resultat
+
+
+def nombre_actions(tickers: list[str]) -> pd.Series:
+    """Nombre d'actions en circulation actuel de chaque titre (yfinance), avec cache."""
+    chemin = _chemin_cache(f"actions_{'_'.join(tickers)}")
+    if chemin.exists():
+        return pd.read_pickle(chemin)
+
+    import yfinance as yf
+
+    resultat = pd.Series({t: float(yf.Ticker(t).fast_info["shares"]) for t in tickers}, name="actions")
+    resultat.to_pickle(chemin)
+    return resultat
+
+
 def simuler_prix(
     n_jours: int = 1260,
     s0: float = 100.0,
