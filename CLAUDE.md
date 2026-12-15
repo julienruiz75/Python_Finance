@@ -93,7 +93,11 @@ Longueur indicative : 25 à 50 cellules. Plus long au niveau Expert/Quant trader
 ## 7. Style graphique
 
 - Tous les notebooks importent le thème commun : `from quantlib.style import apply_style; apply_style()`.
-- **Plotly** pour l'interactif et la 3D (surfaces de vol, greeks, densités, courbes de taux dans le temps), **Matplotlib** pour les figures statiques soignées.
+- **Choisir pour chaque graphique la bibliothèque la plus lisible**, sans en privilégier une par défaut :
+  - **Plotly** quand l'interaction apporte de l'information : longues séries réelles (survol pour lire date et valeur, zoom, curseur de période), nombreuses séries à comparer, chandeliers, sliders sur un paramètre, 3D (surfaces de vol, greeks, courbes de taux dans le temps) ;
+  - **Matplotlib** pour les figures explicatives annotées, les schémas, les courbes théoriques et les comparaisons multi-panneaux statiques ;
+  - **seaborn** (au-dessus de Matplotlib) pour les graphiques statistiques : distributions avec densité, boîtes à moustaches avec points, heatmaps annotées, régressions.
+  - Les figures Plotly s'affichent sur GitHub en image fixe : elles doivent rester lisibles sans interaction (pas de treemap à petites cases, pas de texte minuscule).
 - Thème sombre élégant et cohérent sur les 365 jours : fond sombre, une palette fixe de 5–6 couleurs, police lisible, grilles discrètes.
 - Chaque graphique a : un titre, des axes nommés avec unités, une légende si plusieurs séries, et une phrase d'interprétation juste en dessous.
 - Préférer les sliders/animations Plotly quand ils aident à comprendre un paramètre (vol, maturité, corrélation…).
