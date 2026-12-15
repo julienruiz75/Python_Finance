@@ -5,7 +5,7 @@ Un seul appel en tête de notebook :
     from quantlib.style import apply_style
     apply_style()
 
-configure Matplotlib et Plotly avec le même thème sombre, la même palette
+configure Matplotlib et Plotly avec le même thème clair (fond blanc), la même palette
 et les mêmes polices, pour que tous les graphiques du projet se ressemblent.
 """
 
@@ -17,20 +17,21 @@ import plotly.graph_objects as go
 import plotly.io as pio
 
 # --- Couleurs de fond et de texte -------------------------------------------
-FOND = "#0D1117"        # fond de la figure
-PANNEAU = "#131A24"     # fond de la zone de tracé
-GRILLE = "#253041"      # lignes de grille discrètes
-TEXTE = "#E6EDF3"       # texte principal
-TEXTE_SECONDAIRE = "#8B98A9"
+FOND = "#FFFFFF"        # fond de la figure
+PANNEAU = "#FFFFFF"     # fond de la zone de tracé
+GRILLE = "#E6E9EF"      # lignes de grille discrètes
+AXES = "#9AA3AF"        # traits des axes
+TEXTE = "#1F2937"       # texte principal (gris très foncé, plus doux que le noir)
+TEXTE_SECONDAIRE = "#6B7280"
 
 # --- Palette fixe (6 couleurs), dans l'ordre d'utilisation -------------------
 PALETTE = {
-    "cyan": "#4CC9F0",
-    "corail": "#F7577A",
-    "ambre": "#FFB703",
-    "vert": "#2EC4B6",
-    "violet": "#9D7BFF",
-    "orange": "#FB8500",
+    "cyan": "#2F6DB5",      # bleu (couleur principale)
+    "corail": "#D1495B",    # rouge
+    "ambre": "#E3A21A",     # or
+    "vert": "#2A9D8F",      # vert
+    "violet": "#7B5EA7",    # violet
+    "orange": "#EE7733",    # orange
 }
 COULEURS = list(PALETTE.values())
 
@@ -40,43 +41,46 @@ BAISSE = PALETTE["corail"]
 
 
 def _style_matplotlib() -> None:
-    """Applique le thème sombre à Matplotlib."""
+    """Applique le thème clair à Matplotlib."""
     mpl.rcParams.update({
         "figure.facecolor": FOND,
         "figure.edgecolor": FOND,
         "figure.figsize": (11, 5.5),
-        "figure.dpi": 110,
+        "figure.dpi": 120,
         "savefig.facecolor": FOND,
         "savefig.bbox": "tight",
         "axes.facecolor": PANNEAU,
-        "axes.edgecolor": GRILLE,
+        "axes.edgecolor": AXES,
         "axes.labelcolor": TEXTE,
         "axes.titlecolor": TEXTE,
-        "axes.titlesize": 14,
+        "axes.titlesize": 15,
         "axes.titleweight": "bold",
         "axes.titlelocation": "left",
         "axes.titlepad": 12,
-        "axes.labelsize": 11,
+        "axes.labelsize": 12,
         "axes.grid": True,
         "axes.axisbelow": True,
         "axes.spines.top": False,
         "axes.spines.right": False,
         "axes.prop_cycle": mpl.cycler(color=COULEURS),
         "grid.color": GRILLE,
-        "grid.linewidth": 0.6,
-        "grid.alpha": 0.8,
-        "xtick.color": TEXTE_SECONDAIRE,
-        "ytick.color": TEXTE_SECONDAIRE,
-        "xtick.labelsize": 10,
-        "ytick.labelsize": 10,
+        "grid.linewidth": 0.8,
+        "grid.alpha": 1.0,
+        "xtick.color": AXES,
+        "xtick.labelcolor": TEXTE_SECONDAIRE,
+        "ytick.color": AXES,
+        "ytick.labelcolor": TEXTE_SECONDAIRE,
+        "xtick.labelsize": 11,
+        "ytick.labelsize": 11,
         "text.color": TEXTE,
         "font.family": "DejaVu Sans",
-        "font.size": 11,
+        "font.size": 12,
         "legend.frameon": True,
         "legend.facecolor": FOND,
+        "legend.framealpha": 0.9,
         "legend.edgecolor": GRILLE,
         "legend.labelcolor": TEXTE,
-        "legend.fontsize": 10,
+        "legend.fontsize": 11,
         "lines.linewidth": 2.0,
         "patch.edgecolor": FOND,
         "image.cmap": "viridis",
@@ -91,8 +95,8 @@ def _style_plotly(largeur_png: int = 1000, hauteur_png: int = 560) -> None:
     de secours, affichée par GitHub qui n'exécute pas le JavaScript.
     """
     axe = dict(
-        gridcolor=GRILLE, zerolinecolor=GRILLE, linecolor=GRILLE,
-        tickcolor=GRILLE, title_font=dict(color=TEXTE, size=13),
+        gridcolor=GRILLE, zerolinecolor=GRILLE, linecolor=AXES, showline=True,
+        tickcolor=AXES, title_font=dict(color=TEXTE, size=13),
         tickfont=dict(color=TEXTE_SECONDAIRE, size=11),
     )
     template = go.layout.Template(
@@ -107,12 +111,12 @@ def _style_plotly(largeur_png: int = 1000, hauteur_png: int = 560) -> None:
             yaxis=axe,
             legend=dict(bgcolor="rgba(0,0,0,0)", bordercolor=GRILLE,
                         font=dict(color=TEXTE)),
-            hoverlabel=dict(bgcolor=PANNEAU, font=dict(color=TEXTE)),
+            hoverlabel=dict(bgcolor=FOND, bordercolor=AXES, font=dict(color=TEXTE)),
             margin=dict(l=70, r=30, t=80, b=60),
             scene=dict(
-                xaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
-                yaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
-                zaxis=dict(backgroundcolor=PANNEAU, gridcolor=GRILLE, color=TEXTE),
+                xaxis=dict(backgroundcolor="#F5F7FA", gridcolor=GRILLE, color=TEXTE),
+                yaxis=dict(backgroundcolor="#F5F7FA", gridcolor=GRILLE, color=TEXTE),
+                zaxis=dict(backgroundcolor="#F5F7FA", gridcolor=GRILLE, color=TEXTE),
             ),
         )
     )

@@ -98,7 +98,7 @@ Longueur indicative : 25 à 50 cellules. Plus long au niveau Expert/Quant trader
   - **Matplotlib** pour les figures explicatives annotées, les schémas, les courbes théoriques et les comparaisons multi-panneaux statiques ;
   - **seaborn** (au-dessus de Matplotlib) pour les graphiques statistiques : distributions avec densité, boîtes à moustaches avec points, heatmaps annotées, régressions.
   - Les figures Plotly s'affichent sur GitHub en image fixe : elles doivent rester lisibles sans interaction (pas de treemap à petites cases, pas de texte minuscule).
-- Thème sombre élégant et cohérent sur les 365 jours : fond sombre, une palette fixe de 5–6 couleurs, police lisible, grilles discrètes.
+- Thème clair élégant et cohérent sur les 365 jours : **fond blanc**, une palette fixe de 6 couleurs soutenues (bleu, rouge, or, vert, violet, orange), texte gris très foncé, police lisible, grilles discrètes. Pas de fond noir.
 - Chaque graphique a : un titre, des axes nommés avec unités, une légende si plusieurs séries, et une phrase d'interprétation juste en dessous.
 - Préférer les sliders/animations Plotly quand ils aident à comprendre un paramètre (vol, maturité, corrélation…).
 - Pas de graphique décoratif : chaque figure doit expliquer quelque chose.
