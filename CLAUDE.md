@@ -10,7 +10,7 @@ Créer **un notebook Jupyter par jour pendant 365 jours** : chaque notebook est 
 
 - **Julien**, étudiant en MSc ingénierie financière et mathématiques appliquées (CY Tech), stagiaire en salle de marché equity derivatives (BNP Paribas, Exchange Traded Solutions : warrants, turbos, certificats).
 - Objectif : **devenir quant trader** et être excellent en entretien.
-- Langue : **tout en français** (texte, commentaires du code, titres des graphiques). Les termes techniques anglais usuels (delta, smile, market making…) restent en anglais.
+- Langue : **tout en français** (texte, commentaires du code, titres des graphiques). Les termes techniques anglais usuels (delta, smile, market making…) restent en anglais. **Dès qu'un terme anglais est celui qu'on emploie sur les desks, même en France, on l'utilise plutôt que la traduction**, dans le texte comme dans les graphiques : long / short (long call, short put, short forward, position short), spread, market maker, market order, limit order, stop order, stop-limit, strike, breakeven, hedge / hedging, total return.
 - Le repo est public sur GitHub (compte `julienruiz75`) : c'est aussi une vitrine pour les recruteurs. La qualité de rédaction et de rendu visuel compte.
 
 ## 3. Le plan
