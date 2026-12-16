@@ -100,6 +100,9 @@ Longueur indicative : 25 à 50 cellules. Plus long au niveau Expert/Quant trader
   - Les figures Plotly s'affichent sur GitHub en image fixe : elles doivent rester lisibles sans interaction (pas de treemap à petites cases, pas de texte minuscule).
 - Thème clair élégant et cohérent sur les 365 jours : **fond blanc**, une palette fixe de 6 couleurs soutenues (bleu, rouge, or, vert, violet, orange), texte gris très foncé, police lisible, grilles discrètes. Pas de fond noir.
 - Chaque graphique a : un titre, des axes nommés avec unités, une légende si plusieurs séries, et une phrase d'interprétation juste en dessous.
+- **Légendes hors du tracé** : au-dessus du graphique (helper `legende(ax, ...)` de `quantlib.style` en Matplotlib, légende horizontale au-dessus ou en dessous en Plotly), jamais posées sur les courbes.
+- **Aucun texte sur une courbe** : annotations placées dans une zone vide, avec une flèche si besoin ; les précisions longues vont en note sous le graphique (`note(ax, ...)`).
+- Zone de tracé gris très clair sur fond blanc, grille blanche, pas de cadre ; remplissages sous les courbes en dégradé (`degrade(ax, ...)` en Matplotlib, `fillgradient` en Plotly) ; titres en gras à gauche.
 - Préférer les sliders/animations Plotly quand ils aident à comprendre un paramètre (vol, maturité, corrélation…).
 - Pas de graphique décoratif : chaque figure doit expliquer quelque chose.
 
