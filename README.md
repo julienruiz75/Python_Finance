@@ -8,7 +8,7 @@ Tout est rédigé en français ; les termes techniques usuels (delta, smile, mar
 
 ## Avancement
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **9 / 365** jours (2.5%)
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **10 / 365** jours (2.7%)
 
 ## Les cinq niveaux
 
@@ -35,6 +35,7 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 | 007 | [Panorama des produits dérivés](notebooks/mois_01/jour_007_panorama-produits-derives.ipynb) | Bases | Forwards, futures, options, swaps : rôle, usages, tailles de marché |
 | 008 | [Actions, dividendes et indices](notebooks/mois_01/jour_008_actions-dividendes-indices.ipynb) | Bases | Prix ajusté, splits, indice pondéré par capitalisation |
 | 009 | [Le carnet d'ordres et les types d'ordres](notebooks/mois_01/jour_009_carnet-ordres-types-ordres.ipynb) | Bases | Bid/ask, ordre limite, marché, stop, priorité prix-temps |
+| 010 | [Coûts de transaction](notebooks/mois_01/jour_010_couts-transaction.ipynb) | Bases | Demi-spread, slippage, commission, impact |
 
 ## Structure de chaque notebook
 
@@ -55,7 +56,8 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 ├── src/quantlib/               # fonctions réutilisées d'un jour à l'autre
 │   ├── style.py                # thème graphique commun
 │   ├── data.py                 # téléchargement de prix (yfinance) avec cache
-│   └── carnet.py               # carnet d'ordres et moteur d'appariement (jour 9)
+│   ├── carnet.py               # carnet d'ordres et moteur d'appariement (jour 9)
+│   └── couts.py                # modèle de coûts de transaction (jour 10)
 ├── notebooks/mois_XX/          # les notebooks, un dossier par mois
 └── data/                       # cache local des données (non versionné)
 ```
