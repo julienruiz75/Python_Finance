@@ -69,7 +69,7 @@ Autres commandes possibles :
 Chaque notebook est un **cours autonome** qui se lit comme un chapitre de livre.
 
 1. **En-tête** : `# Jour N — <titre>`, niveau, thème du mois, durée de lecture estimée.
-2. **Objectifs** : 3 à 5 choses que je saurai faire à la fin. **Prérequis** : les jours précédents utiles (avec leur numéro).
+2. **Objectifs** : 3 à 5 puces simples (sans phrase d'introduction du type « je saurai… », sans numéros). **Prérequis** : les jours précédents utiles (avec leur numéro).
 3. **Intuition** : l'idée en mots simples, avec un exemple concret de marché (si possible lié aux equity derivatives ou aux produits de bourse).
 4. **Théorie et maths** :
    - définitions précises, formules en LaTeX (`$...$` et `$$...$$`) ;
