@@ -8,7 +8,7 @@ Tout est rédigé en français ; les termes techniques usuels (delta, smile, mar
 
 ## Avancement
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **11 / 365** jours (3.0%)
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **12 / 365** jours (3.3%)
 
 ## Les cinq niveaux
 
@@ -37,6 +37,7 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 | 009 | [Le carnet d'ordres et les types d'ordres](notebooks/mois_01/jour_009_carnet-ordres-types-ordres.ipynb) | Bases | Bid/ask, ordre limite, marché, stop, priorité prix-temps |
 | 010 | [Coûts de transaction](notebooks/mois_01/jour_010_couts-transaction.ipynb) | Bases | Demi-spread, slippage, commission, impact |
 | 011 | [Volatilité historique](notebooks/mois_01/jour_011_volatilite-historique.ipynb) | Bases | Écart-type annualisé σ√252, fenêtres glissantes, EWMA |
+| 012 | [Covariance et corrélation](notebooks/mois_01/jour_012_covariance-correlation.ipynb) | Bases | Matrice Σ, Pearson vs Spearman, corrélation glissante |
 
 ## Structure de chaque notebook
 
@@ -59,7 +60,8 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 │   ├── data.py                 # téléchargement de prix (yfinance) avec cache
 │   ├── carnet.py               # carnet d'ordres et moteur d'appariement (jour 9)
 │   ├── couts.py                # modèle de coûts de transaction (jour 10)
-│   └── volatilite.py           # volatilité historique : fenêtre glissante, EWMA (jour 11)
+│   ├── volatilite.py           # volatilité historique : fenêtre glissante, EWMA (jour 11)
+│   └── correlation.py          # covariance, corrélation, Spearman, Fisher (jour 12)
 ├── notebooks/mois_XX/          # les notebooks, un dossier par mois
 └── data/                       # cache local des données (non versionné)
 ```
