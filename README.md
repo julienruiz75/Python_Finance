@@ -8,7 +8,7 @@ Tout est rédigé en français ; les termes techniques usuels (delta, smile, mar
 
 ## Avancement
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **13 / 365** jours (3.6%)
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **14 / 365** jours (3.8%)
 
 ## Les cinq niveaux
 
@@ -39,6 +39,7 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 | 011 | [Volatilité historique](notebooks/mois_01/jour_011_volatilite-historique.ipynb) | Bases | Écart-type annualisé σ√252, fenêtres glissantes, EWMA |
 | 012 | [Covariance et corrélation](notebooks/mois_01/jour_012_covariance-correlation.ipynb) | Bases | Matrice Σ, Pearson vs Spearman, corrélation glissante |
 | 013 | [Vente à découvert, levier et marge](notebooks/mois_01/jour_013_vente-decouvert-levier-marge.ipynb) | Bases | P&L long/short, appel de marge, coût d'emprunt |
+| 014 | [Ratio de Sharpe et mesures de base](notebooks/mois_01/jour_014_ratio-sharpe-mesures-base.ipynb) | Bases | Sharpe, rendement ajusté du risque, annualisation |
 
 ## Structure de chaque notebook
 
@@ -63,7 +64,8 @@ Le plan complet, jour par jour, est dans [`plan_365_quant_trader.csv`](plan_365_
 │   ├── couts.py                # modèle de coûts de transaction (jour 10)
 │   ├── volatilite.py           # volatilité historique : fenêtre glissante, EWMA (jour 11)
 │   ├── correlation.py          # covariance, corrélation, Spearman, Fisher (jour 12)
-│   └── levier.py               # vente à découvert, levier, compte sur marge (jour 13)
+│   ├── levier.py               # vente à découvert, levier, compte sur marge (jour 13)
+│   └── performance.py          # Sharpe, Sortino, drawdown, erreur type du Sharpe (jour 14)
 ├── notebooks/mois_XX/          # les notebooks, un dossier par mois
 └── data/                       # cache local des données (non versionné)
 ```
